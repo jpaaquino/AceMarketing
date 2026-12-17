@@ -1,0 +1,707 @@
+[
+  {
+    "id": "CG-012",
+    "metricoolId": 466086373,
+    "uuid": "6123101494939174186",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8605074&openWithPostUuid=6123101494939174186",
+    "eastern": "2026-12-14 12:00",
+    "publicationDate": {
+      "dateTime": "2026-12-14T18:00:00",
+      "timezone": "Europe/Madrid"
+    },
+    "handle": "@calorie.genius.app",
+    "network": "tiktok",
+    "status": "PENDING",
+    "autoPublish": true,
+    "draft": false,
+    "tiktokData": {
+      "privacyOption": "PUBLIC_TO_EVERYONE",
+      "commercialContentOwnBrand": true,
+      "title": "A can of chickpeas makes two sandwiches.",
+      "photoCoverIndex": 0
+    },
+    "caption": "Got a can of chickpeas and some bread? Lunch for two.",
+    "format": "Carousel",
+    "media": [
+      {
+        "url": "https://static.metricool.com/common/202612/8605074-mtr_15195959569340380777.jpg",
+        "local": "CG-012/exports/slide-01.jpg",
+        "sha256": "082cc6036c9840f6f9018ccbed142b5c23e7703cced85de797d7df9f504e0af8"
+      },
+      {
+        "url": "https://static.metricool.com/common/202612/8605074-mtr_5198970538824214152.jpg",
+        "local": "CG-012/exports/slide-02.jpg",
+        "sha256": "71734b51c3215e4902dceae564951c82edb11a70576f2488988598b4a8480392"
+      }
+    ]
+  },
+  {
+    "id": "CG-018",
+    "metricoolId": 466159957,
+    "uuid": "-4854385307206529064",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8605074&openWithPostUuid=-4854385307206529064",
+    "eastern": "2026-12-14 16:00",
+    "publicationDate": {
+      "dateTime": "2026-12-14T22:00:00",
+      "timezone": "Europe/Madrid"
+    },
+    "handle": "@calorie.genius.app",
+    "network": "tiktok",
+    "status": "PENDING",
+    "autoPublish": true,
+    "draft": false,
+    "tiktokData": {
+      "privacyOption": "PUBLIC_TO_EVERYONE",
+      "commercialContentOwnBrand": true,
+      "title": "How much dry rice is in this cooked bowl?",
+      "photoCoverIndex": 0,
+      "isAigc": true
+    },
+    "caption": "Same rice, different weights. Download Calorie Genius free on the App Store.",
+    "format": "Video",
+    "media": [
+      {
+        "url": "https://static.metricool.com/video/6807881/202612/84d4c6605ebb4e93.mp4",
+        "local": "CG-018/exports/cooked-rice.mp4",
+        "sha256": "bc1861b40d5ba2e20c127851e6cc3727295154ae8d60bc183dfed20da7ce0072"
+      }
+    ]
+  },
+  {
+    "id": "CG-019",
+    "metricoolId": 466160748,
+    "uuid": "2034576171069882498",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8605074&openWithPostUuid=2034576171069882498",
+    "eastern": "2026-12-14 20:00",
+    "publicationDate": {
+      "dateTime": "2026-12-15T02:00:00",
+      "timezone": "Europe/Madrid"
+    },
+    "handle": "@calorie.genius.app",
+    "network": "tiktok",
+    "status": "PENDING",
+    "autoPublish": true,
+    "draft": false,
+    "tiktokData": {
+      "privacyOption": "PUBLIC_TO_EVERYONE",
+      "commercialContentOwnBrand": true,
+      "title": "Pack salad so the greens stay crisp",
+      "photoCoverIndex": 0,
+      "isAigc": true
+    },
+    "caption": "Dressing first. Lettuce last.",
+    "format": "Slideshow",
+    "media": [
+      {
+        "url": "https://static.metricool.com/video/6807881/202612/16613815022f47fd.mp4",
+        "local": "CG-019/exports/slideshow.mp4",
+        "sha256": "440f970c79f9d613140a1a0ea2075928127164f15a147195389a78ebc8ac987a"
+      }
+    ]
+  },
+  {
+    "id": "CG-013",
+    "metricoolId": 466086374,
+    "uuid": "-5798167949788034642",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8605074&openWithPostUuid=-5798167949788034642",
+    "eastern": "2026-12-15 12:00",
+    "publicationDate": {
+      "dateTime": "2026-12-15T18:00:00",
+      "timezone": "Europe/Madrid"
+    },
+    "handle": "@calorie.genius.app",
+    "network": "tiktok",
+    "status": "PENDING",
+    "autoPublish": true,
+    "draft": false,
+    "tiktokData": {
+      "privacyOption": "PUBLIC_TO_EVERYONE",
+      "commercialContentOwnBrand": true,
+      "title": "How much peanut butter made it onto the toast?",
+      "photoCoverIndex": 0
+    },
+    "caption": "The tare button earns its keep at breakfast.",
+    "format": "Carousel",
+    "media": [
+      {
+        "url": "https://static.metricool.com/common/202612/8605074-mtr_5670231471529924409.jpg",
+        "local": "CG-013/exports/slide-01.jpg",
+        "sha256": "2a9b3c4507ca49f05eb992193e8b39a36d7b5e7781e31eb262f5a8e5bf74390a"
+      },
+      {
+        "url": "https://static.metricool.com/common/202612/8605074-mtr_13557804723908069085.jpg",
+        "local": "CG-013/exports/slide-02.jpg",
+        "sha256": "1f729fef2f809930b09cc389c3cced758da6e2fa61009ae7ef537b5869464485"
+      }
+    ]
+  },
+  {
+    "id": "CG-020",
+    "metricoolId": 466160940,
+    "uuid": "-8560550397478941358",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8605074&openWithPostUuid=-8560550397478941358",
+    "eastern": "2026-12-15 16:00",
+    "publicationDate": {
+      "dateTime": "2026-12-15T22:00:00",
+      "timezone": "Europe/Madrid"
+    },
+    "handle": "@calorie.genius.app",
+    "network": "tiktok",
+    "status": "PENDING",
+    "autoPublish": true,
+    "draft": false,
+    "tiktokData": {
+      "privacyOption": "PUBLIC_TO_EVERYONE",
+      "commercialContentOwnBrand": true,
+      "title": "Turn frozen dumplings into dinner",
+      "photoCoverIndex": 0,
+      "isAigc": true
+    },
+    "caption": "The freezer did most of the work on this one.",
+    "format": "Slideshow",
+    "media": [
+      {
+        "url": "https://static.metricool.com/video/6807881/202612/15fe72f71c804336.mp4",
+        "local": "CG-020/exports/slideshow.mp4",
+        "sha256": "b69781d717aca8ac746ccd57a2f10a3ffbf12ea1adc28bf09cddc4279cac5106"
+      }
+    ]
+  },
+  {
+    "id": "CG-021",
+    "metricoolId": 466161025,
+    "uuid": "3882069540150395185",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8605074&openWithPostUuid=3882069540150395185",
+    "eastern": "2026-12-15 20:00",
+    "publicationDate": {
+      "dateTime": "2026-12-16T02:00:00",
+      "timezone": "Europe/Madrid"
+    },
+    "handle": "@calorie.genius.app",
+    "network": "tiktok",
+    "status": "PENDING",
+    "autoPublish": true,
+    "draft": false,
+    "tiktokData": {
+      "privacyOption": "PUBLIC_TO_EVERYONE",
+      "commercialContentOwnBrand": true,
+      "title": "Can a photo see the rice under the chicken?",
+      "photoCoverIndex": 0,
+      "isAigc": true
+    },
+    "caption": "Know how much rice you served? Use that weight.",
+    "format": "Video",
+    "media": [
+      {
+        "url": "https://static.metricool.com/video/6807881/202612/69800904771f42e3.mp4",
+        "local": "CG-021/exports/video.mp4",
+        "sha256": "70b3ac30a92d8e4c72f59fbf68e23882e20e66a1854fd9586d5cb8742e0182cf"
+      }
+    ]
+  },
+  {
+    "id": "CG-014",
+    "metricoolId": 466086377,
+    "uuid": "-7343793041214124914",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8605074&openWithPostUuid=-7343793041214124914",
+    "eastern": "2026-12-16 12:00",
+    "publicationDate": {
+      "dateTime": "2026-12-16T18:00:00",
+      "timezone": "Europe/Madrid"
+    },
+    "handle": "@calorie.genius.app",
+    "network": "tiktok",
+    "status": "PENDING",
+    "autoPublish": true,
+    "draft": false,
+    "tiktokData": {
+      "privacyOption": "PUBLIC_TO_EVERYONE",
+      "commercialContentOwnBrand": true,
+      "title": "Corn tortillas cracking at the fold?",
+      "photoCoverIndex": 0
+    },
+    "caption": "Warm tortillas make taco night a little less messy.",
+    "format": "Carousel",
+    "media": [
+      {
+        "url": "https://static.metricool.com/common/202612/8605074-mtr_3327007487772775780.jpg",
+        "local": "CG-014/exports/slide-01.jpg",
+        "sha256": "22f7af49a73746c4381ea3b2a2f260b16ed0f3a6bb91a2b2b42fd8f70c213c0d"
+      },
+      {
+        "url": "https://static.metricool.com/common/202612/8605074-mtr_12716557205105512996.jpg",
+        "local": "CG-014/exports/slide-02.jpg",
+        "sha256": "4e6e4db80100121d94d595a40fb472a6623cdb684c9a48e1beeeb4e190ebd1f0"
+      }
+    ]
+  },
+  {
+    "id": "CG-022",
+    "metricoolId": 466161214,
+    "uuid": "-6676281466860384736",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8605074&openWithPostUuid=-6676281466860384736",
+    "eastern": "2026-12-16 16:00",
+    "publicationDate": {
+      "dateTime": "2026-12-16T22:00:00",
+      "timezone": "Europe/Madrid"
+    },
+    "handle": "@calorie.genius.app",
+    "network": "tiktok",
+    "status": "PENDING",
+    "autoPublish": true,
+    "draft": false,
+    "tiktokData": {
+      "privacyOption": "PUBLIC_TO_EVERYONE",
+      "commercialContentOwnBrand": true,
+      "title": "How much dressing left the cup?",
+      "photoCoverIndex": 0,
+      "isAigc": true
+    },
+    "caption": "No guessing how full that little cup was.",
+    "format": "Video",
+    "media": [
+      {
+        "url": "https://static.metricool.com/video/6807881/202612/1959e8cc9a3943a8.mp4",
+        "local": "CG-022/exports/video.mp4",
+        "sha256": "25f9cd4ee87fadfcf4c1c7c8c422957b01d118c571aaefaec3ef46124f12071c"
+      }
+    ]
+  },
+  {
+    "id": "CG-023",
+    "metricoolId": 466161272,
+    "uuid": "53563771814954563",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8605074&openWithPostUuid=53563771814954563",
+    "eastern": "2026-12-16 20:00",
+    "publicationDate": {
+      "dateTime": "2026-12-17T02:00:00",
+      "timezone": "Europe/Madrid"
+    },
+    "handle": "@calorie.genius.app",
+    "network": "tiktok",
+    "status": "PENDING",
+    "autoPublish": true,
+    "draft": false,
+    "tiktokData": {
+      "privacyOption": "PUBLIC_TO_EVERYONE",
+      "commercialContentOwnBrand": true,
+      "title": "Make a Buffalo chicken baked potato",
+      "photoCoverIndex": 0,
+      "isAigc": true
+    },
+    "caption": "A very good use for the last handful of chicken.",
+    "format": "Slideshow",
+    "media": [
+      {
+        "url": "https://static.metricool.com/video/6807881/202612/e49a063523254a63.mp4",
+        "local": "CG-023/exports/slideshow.mp4",
+        "sha256": "fead83d79073a6a7ccf4ef92b3cabebfd14f0026558cfb6ea10f895eb21be5c1"
+      }
+    ]
+  },
+  {
+    "id": "CG-015",
+    "metricoolId": 466086384,
+    "uuid": "-1532004895797851027",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8605074&openWithPostUuid=-1532004895797851027",
+    "eastern": "2026-12-17 12:00",
+    "publicationDate": {
+      "dateTime": "2026-12-17T18:00:00",
+      "timezone": "Europe/Madrid"
+    },
+    "handle": "@calorie.genius.app",
+    "network": "tiktok",
+    "status": "PENDING",
+    "autoPublish": true,
+    "draft": false,
+    "tiktokData": {
+      "privacyOption": "PUBLIC_TO_EVERYONE",
+      "commercialContentOwnBrand": true,
+      "title": "Popcorn says 15 calories. For how much?",
+      "photoCoverIndex": 0
+    },
+    "caption": "“Per cup popped” is the part to look for on movie night.",
+    "format": "Carousel",
+    "media": [
+      {
+        "url": "https://static.metricool.com/common/202612/8605074-mtr_17247433118808049550.jpg",
+        "local": "CG-015/exports/slide-01.jpg",
+        "sha256": "65486340475a331f0e9d1b06bc7b6898760ae17d005cb311414f44a91e0f0d09"
+      },
+      {
+        "url": "https://static.metricool.com/common/202612/8605074-mtr_1340016616512584147.jpg",
+        "local": "CG-015/exports/slide-02.jpg",
+        "sha256": "e132abeb3676af29aed8d5630f5e5e15bea2d3303be7db80575660bb3a7ba7ea"
+      }
+    ]
+  },
+  {
+    "id": "CG-024",
+    "metricoolId": 466161335,
+    "uuid": "-5124939438797273880",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8605074&openWithPostUuid=-5124939438797273880",
+    "eastern": "2026-12-17 16:00",
+    "publicationDate": {
+      "dateTime": "2026-12-17T22:00:00",
+      "timezone": "Europe/Madrid"
+    },
+    "handle": "@calorie.genius.app",
+    "network": "tiktok",
+    "status": "PENDING",
+    "autoPublish": true,
+    "draft": false,
+    "tiktokData": {
+      "privacyOption": "PUBLIC_TO_EVERYONE",
+      "commercialContentOwnBrand": true,
+      "title": "How much milk is in a 16-ounce iced latte?",
+      "photoCoverIndex": 0,
+      "isAigc": true
+    },
+    "caption": "Making your own iced latte? Try Calorie Genius on the App Store.",
+    "format": "Slideshow",
+    "media": [
+      {
+        "url": "https://static.metricool.com/video/6807881/202612/50f5cd0d45574fd8.mp4",
+        "local": "CG-024/exports/slideshow.mp4",
+        "sha256": "4649df6a7aef71fbf6527f4b433d085104530457fa2ff8f6f79beeaa1131030f"
+      }
+    ]
+  },
+  {
+    "id": "CG-025",
+    "metricoolId": 466161391,
+    "uuid": "-6835949156716229506",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8605074&openWithPostUuid=-6835949156716229506",
+    "eastern": "2026-12-17 20:00",
+    "publicationDate": {
+      "dateTime": "2026-12-18T02:00:00",
+      "timezone": "Europe/Madrid"
+    },
+    "handle": "@calorie.genius.app",
+    "network": "tiktok",
+    "status": "PENDING",
+    "autoPublish": true,
+    "draft": false,
+    "tiktokData": {
+      "privacyOption": "PUBLIC_TO_EVERYONE",
+      "commercialContentOwnBrand": true,
+      "title": "Why a cup of flour can make cookies dry",
+      "photoCoverIndex": 0,
+      "isAigc": true
+    },
+    "caption": "One for the cookie-baking group chat.",
+    "format": "Video",
+    "media": [
+      {
+        "url": "https://static.metricool.com/video/6807881/202612/b89396212d5048b4.mp4",
+        "local": "CG-025/exports/video.mp4",
+        "sha256": "528cc68fc249a586be7b89e44f140f0582f2cbdb7ac9cfcbfeae59d83c54c3d3"
+      }
+    ]
+  },
+  {
+    "id": "CG-016",
+    "metricoolId": 466086389,
+    "uuid": "-9040221455988667023",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8605074&openWithPostUuid=-9040221455988667023",
+    "eastern": "2026-12-18 12:00",
+    "publicationDate": {
+      "dateTime": "2026-12-18T18:00:00",
+      "timezone": "Europe/Madrid"
+    },
+    "handle": "@calorie.genius.app",
+    "network": "tiktok",
+    "status": "PENDING",
+    "autoPublish": true,
+    "draft": false,
+    "tiktokData": {
+      "privacyOption": "PUBLIC_TO_EVERYONE",
+      "commercialContentOwnBrand": true,
+      "title": "Two slices. What fraction of the pizza is that?",
+      "photoCoverIndex": 0
+    },
+    "caption": "How many slices did the whole pizza start with?",
+    "format": "Carousel",
+    "media": [
+      {
+        "url": "https://static.metricool.com/common/202612/8605074-mtr_17193123258302346665.jpg",
+        "local": "CG-016/exports/slide-01.jpg",
+        "sha256": "5039ad245b9f008c561de39af5fcc6d370dfbe34c681c6a1b73fc62eb048f532"
+      },
+      {
+        "url": "https://static.metricool.com/common/202612/8605074-mtr_13009116466163323164.jpg",
+        "local": "CG-016/exports/slide-02.jpg",
+        "sha256": "90198309b4899f973cfb80b07c31fc371841da805a7fb7cd77428d17d25a15d3"
+      }
+    ]
+  },
+  {
+    "id": "CG-026",
+    "metricoolId": 466161454,
+    "uuid": "1958069026770536471",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8605074&openWithPostUuid=1958069026770536471",
+    "eastern": "2026-12-18 16:00",
+    "publicationDate": {
+      "dateTime": "2026-12-18T22:00:00",
+      "timezone": "Europe/Madrid"
+    },
+    "handle": "@calorie.genius.app",
+    "network": "tiktok",
+    "status": "PENDING",
+    "autoPublish": true,
+    "draft": false,
+    "tiktokData": {
+      "privacyOption": "PUBLIC_TO_EVERYONE",
+      "commercialContentOwnBrand": true,
+      "title": "What to do with the rest of the tomato paste",
+      "photoCoverIndex": 0,
+      "isAigc": true
+    },
+    "caption": "Future chili night just got a little easier.",
+    "format": "Video",
+    "media": [
+      {
+        "url": "https://static.metricool.com/video/6807881/202612/eb3b2ee5424f4e21.mp4",
+        "local": "CG-026/exports/video.mp4",
+        "sha256": "ff309d25ae804427963c985dbb569c09847dd9a5da1281f05accdc83e6cb9b72"
+      }
+    ]
+  },
+  {
+    "id": "CG-027",
+    "metricoolId": 466161514,
+    "uuid": "-456752789713171032",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8605074&openWithPostUuid=-456752789713171032",
+    "eastern": "2026-12-18 20:00",
+    "publicationDate": {
+      "dateTime": "2026-12-19T02:00:00",
+      "timezone": "Europe/Madrid"
+    },
+    "handle": "@calorie.genius.app",
+    "network": "tiktok",
+    "status": "PENDING",
+    "autoPublish": true,
+    "draft": false,
+    "tiktokData": {
+      "privacyOption": "PUBLIC_TO_EVERYONE",
+      "commercialContentOwnBrand": true,
+      "title": "Did you count the butter twice in boxed mac?",
+      "photoCoverIndex": 0,
+      "isAigc": true
+    },
+    "caption": "That little “as prepared” can do a lot of work.",
+    "format": "Slideshow",
+    "media": [
+      {
+        "url": "https://static.metricool.com/video/6807881/202612/bb5162fce46f4afa.mp4",
+        "local": "CG-027/exports/slideshow.mp4",
+        "sha256": "db4b909b8b878ff3a30e57a0e0b73ccc2729f0c36738ff138353052e8fb906e1"
+      }
+    ]
+  },
+  {
+    "id": "CG-017",
+    "metricoolId": 466086393,
+    "uuid": "2645225791227838587",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8605074&openWithPostUuid=2645225791227838587",
+    "eastern": "2026-12-19 12:00",
+    "publicationDate": {
+      "dateTime": "2026-12-19T18:00:00",
+      "timezone": "Europe/Madrid"
+    },
+    "handle": "@calorie.genius.app",
+    "network": "tiktok",
+    "status": "PENDING",
+    "autoPublish": true,
+    "draft": false,
+    "tiktokData": {
+      "privacyOption": "PUBLIC_TO_EVERYONE",
+      "commercialContentOwnBrand": true,
+      "title": "Sunday soup for Friday lunch? Freeze that bowl.",
+      "photoCoverIndex": 0
+    },
+    "caption": "Future Friday lunch, taken care of.",
+    "format": "Carousel",
+    "media": [
+      {
+        "url": "https://static.metricool.com/common/202612/8605074-mtr_9721887484694884101.jpg",
+        "local": "CG-017/exports/slide-01.jpg",
+        "sha256": "57ae6c42bf989b662717092b5c73195cc1722ff4083b7f427a103576c7b6abb9"
+      },
+      {
+        "url": "https://static.metricool.com/common/202612/8605074-mtr_3772416181801726032.jpg",
+        "local": "CG-017/exports/slide-02.jpg",
+        "sha256": "9905ca070be68c17259bb714ab9d28d9c62ee45251878678a5ba64df17dc7739"
+      }
+    ]
+  },
+  {
+    "id": "CG-028",
+    "metricoolId": 466161572,
+    "uuid": "-7426510398588236186",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8605074&openWithPostUuid=-7426510398588236186",
+    "eastern": "2026-12-19 16:00",
+    "publicationDate": {
+      "dateTime": "2026-12-19T22:00:00",
+      "timezone": "Europe/Madrid"
+    },
+    "handle": "@calorie.genius.app",
+    "network": "tiktok",
+    "status": "PENDING",
+    "autoPublish": true,
+    "draft": false,
+    "tiktokData": {
+      "privacyOption": "PUBLIC_TO_EVERYONE",
+      "commercialContentOwnBrand": true,
+      "title": "Why a 5-ounce tuna can says 113 grams drained",
+      "photoCoverIndex": 0,
+      "isAigc": true
+    },
+    "caption": "This is where “drained” comes in handy.",
+    "format": "Slideshow",
+    "media": [
+      {
+        "url": "https://static.metricool.com/video/6807881/202612/e10b9c9d4c7f4250.mp4",
+        "local": "CG-028/exports/slideshow.mp4",
+        "sha256": "8ab911b6283c387fea148eb29653753d7570db35562372f3411ed2b32b6e1b6a"
+      }
+    ]
+  },
+  {
+    "id": "CG-029",
+    "metricoolId": 466161630,
+    "uuid": "5543414259782206777",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8605074&openWithPostUuid=5543414259782206777",
+    "eastern": "2026-12-19 20:00",
+    "publicationDate": {
+      "dateTime": "2026-12-20T02:00:00",
+      "timezone": "Europe/Madrid"
+    },
+    "handle": "@calorie.genius.app",
+    "network": "tiktok",
+    "status": "PENDING",
+    "autoPublish": true,
+    "draft": false,
+    "tiktokData": {
+      "privacyOption": "PUBLIC_TO_EVERYONE",
+      "commercialContentOwnBrand": true,
+      "title": "Split a bowl? Log your half.",
+      "photoCoverIndex": 0
+    },
+    "caption": "Only ate half? Try logging your share with Calorie Genius on the App Store.",
+    "format": "Video",
+    "media": [
+      {
+        "url": "https://static.metricool.com/video/6807881/202612/71cb50f8ea7b408b.mp4",
+        "local": "CG-029/exports/video.mp4",
+        "sha256": "3de8c884fb7f0e6f3ad130b1bcdf2b75b0c340bb8cdae6e62720c310486e2856"
+      }
+    ]
+  },
+  {
+    "id": "CG-030",
+    "metricoolId": 466161679,
+    "uuid": "477827175224657276",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8605074&openWithPostUuid=477827175224657276",
+    "eastern": "2026-12-20 12:00",
+    "publicationDate": {
+      "dateTime": "2026-12-20T18:00:00",
+      "timezone": "Europe/Madrid"
+    },
+    "handle": "@calorie.genius.app",
+    "network": "tiktok",
+    "status": "PENDING",
+    "autoPublish": true,
+    "draft": false,
+    "tiktokData": {
+      "privacyOption": "PUBLIC_TO_EVERYONE",
+      "commercialContentOwnBrand": true,
+      "title": "Pack a lunch when there’s no fridge",
+      "photoCoverIndex": 0,
+      "isAigc": true
+    },
+    "caption": "Put tomorrow’s water bottle in the freezer tonight.",
+    "format": "Video",
+    "media": [
+      {
+        "url": "https://static.metricool.com/video/6807881/202612/4a82c4f38bb84e20.mp4",
+        "local": "CG-030/exports/video.mp4",
+        "sha256": "80f60408a019bd9d09c51f1d6ef0d689193b65b2012efb996d80e3d0fd3da9c0"
+      }
+    ]
+  },
+  {
+    "id": "CG-031",
+    "metricoolId": 466161994,
+    "uuid": "6409383751327629412",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8605074&openWithPostUuid=6409383751327629412",
+    "eastern": "2026-12-20 16:00",
+    "publicationDate": {
+      "dateTime": "2026-12-20T22:00:00",
+      "timezone": "Europe/Madrid"
+    },
+    "handle": "@calorie.genius.app",
+    "network": "tiktok",
+    "status": "PENDING",
+    "autoPublish": true,
+    "draft": false,
+    "tiktokData": {
+      "privacyOption": "PUBLIC_TO_EVERYONE",
+      "commercialContentOwnBrand": true,
+      "title": "Burrito bowls with five ingredients",
+      "photoCoverIndex": 0,
+      "isAigc": true
+    },
+    "caption": "Here’s the shopping list for burrito bowl night.",
+    "format": "Carousel",
+    "media": [
+      {
+        "url": "https://static.metricool.com/common/202612/8605074-mtr_1342299177579265311.jpeg",
+        "local": "CG-031/exports/slide-01.png",
+        "sha256": "1d9a32308f2c1b87dd86242b9b1b6a4fc37fce1b304084cc58aa9a3909717e25"
+      },
+      {
+        "url": "https://static.metricool.com/common/202612/8605074-mtr_3878708215980152763.jpeg",
+        "local": "CG-031/exports/slide-02.png",
+        "sha256": "889c9bc7559913a2e620e678b97dad4df7c208dfcc99127ba1dd66d3a09517a7"
+      },
+      {
+        "url": "https://static.metricool.com/common/202612/8605074-mtr_8787684844164706210.jpeg",
+        "local": "CG-031/exports/slide-03.png",
+        "sha256": "78d8d6047cf3367159bb8cfb293c4c0d7e8c8f881568b5cb7667d152e21b23c2"
+      }
+    ]
+  },
+  {
+    "id": "CG-032",
+    "metricoolId": 466162057,
+    "uuid": "-374445210373109176",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8605074&openWithPostUuid=-374445210373109176",
+    "eastern": "2026-12-20 20:00",
+    "publicationDate": {
+      "dateTime": "2026-12-21T02:00:00",
+      "timezone": "Europe/Madrid"
+    },
+    "handle": "@calorie.genius.app",
+    "network": "tiktok",
+    "status": "PENDING",
+    "autoPublish": true,
+    "draft": false,
+    "tiktokData": {
+      "privacyOption": "PUBLIC_TO_EVERYONE",
+      "commercialContentOwnBrand": true,
+      "title": "Rescue overnight oats that turned out too thick",
+      "photoCoverIndex": 0,
+      "isAigc": true
+    },
+    "caption": "The ratio I’d save for Sunday night.",
+    "format": "Slideshow",
+    "media": [
+      {
+        "url": "https://static.metricool.com/video/6807881/202612/34043bffbc3b4b7a.mp4",
+        "local": "CG-032/exports/slideshow.mp4",
+        "sha256": "a821104015b8296c6cc077d20b5d8c18ec3bb085bc250fa0fe6eef708dde95cc"
+      }
+    ]
+  }
+]

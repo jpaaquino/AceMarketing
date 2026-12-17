@@ -1,0 +1,5 @@
+# CG-010 image provenance
+
+- oil-pan.png, slide 1. Original illustration created with built-in ImageGen on 2026-12-06. Prompt and generation path are in ../../batches/WEEK-001/source/image-prompts-v0.2.json. The caption identifies the generated kitchen illustration. The depicted spoon serves as an illustration of the worked example.
+- app-store-review.jpg, slide 3. Official publisher-supplied second iPhone screenshot from Calorie Genius in the US App Store, listed version 6.9, retrieved 2026-12-06. [Listing](https://apps.apple.com/us/app/calorie-genius-ai-tracker/id6742751299) · [Apple-hosted file](https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c2/75/86/c27586b2-23e0-2b40-ffeb-6d64db222b11/02-review.png/1290x2796bb.jpg). The file is the original screenshot downloaded for this account. The published slide crops the existing Genius estimate / Fix with Genius row. The proposed correction appears as separate editorial copy. This screenshot depicts the publisher’s example meal.
+- meal.png is a historical v0.1 asset and is excluded from the current delivery.

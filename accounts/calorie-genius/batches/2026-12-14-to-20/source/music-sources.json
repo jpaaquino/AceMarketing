@@ -1,0 +1,29 @@
+{
+  "walking-in-the-park": {
+    "title": "Walking in the Park",
+    "artist": "Diego Nava",
+    "source": "https://mixkit.co/free-stock-music/tag/cooking/",
+    "asset_id": "529",
+    "download": "https://assets.mixkit.co/music/529/529.mp3",
+    "license": "Mixkit Stock Music Free License",
+    "sha256": "90cf3ba3e0e3fa160c3b1902a26a040e960e7c2117a25979ef3af45f1ef5af3e"
+  },
+  "rebecca": {
+    "title": "Rebecca",
+    "artist": "Michael Ramir C.",
+    "source": "https://mixkit.co/free-stock-music/tag/cooking/",
+    "asset_id": "1039",
+    "download": "https://assets.mixkit.co/music/1039/1039.mp3",
+    "license": "Mixkit Stock Music Free License",
+    "sha256": "ed6878344f6a1c367ecb249bc5c896cffeceb5880242a36f8c7acd2b30b69a87"
+  },
+  "winter-wind": {
+    "title": "Winter Wind",
+    "artist": "Diego Nava",
+    "source": "https://mixkit.co/free-stock-music/lounge/",
+    "asset_id": "502",
+    "download": "https://assets.mixkit.co/music/502/502.mp3",
+    "license": "Mixkit Stock Music Free License",
+    "sha256": "253fb74e43f0cb396e0f6ceaee7b4f99f17eb894a63a1bd646db9c8f70753067"
+  }
+}

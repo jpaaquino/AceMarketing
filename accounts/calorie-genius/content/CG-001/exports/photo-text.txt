@@ -1,0 +1,130 @@
+CGC001 — Exact text on each image (revision 2)
+
+The text below is already embedded in the images. caption.txt contains the separate caption for the entire carousel. Repeated card text is preserved.
+
+PHOTO 01
+========================
+FOOD, EXPLAINED
+150 calories.
+For the whole bag?
+CRACKERS
+A LABEL EXAMPLE
+WAIT…
+150
+calories
+PER SERVING
+Check what the number refers to.
+The serving count tells the rest.
+Illustrative packaging • US label example
+calorie genius
+01 / 06
+
+PHOTO 02
+========================
+FOOD, EXPLAINED
+Read these
+two lines first.
+Nutrition Facts
+4 servings per container
+Serving size
+12 crackers (28g)
+Amount per serving
+150
+Calories
+SIMPLIFIED EXAMPLE • NOT A REAL PRODUCT
+150 calories refers to
+12 crackers (28g).
+This bag contains four of those servings.
+Some labels also give a per-package total.
+Check which column you are reading.
+calorie genius
+02 / 06
+
+PHOTO 03
+========================
+FOOD, EXPLAINED
+The whole bag
+is four servings.
+For our example label:
+1 serving
+1 serving
+1 serving
+1 serving
+12 crackers
+12 crackers
+12 crackers
+12 crackers
+(28g)
+(28g)
+(28g)
+(28g)
+150
+150
+150
+150
+calories
+calories
+calories
+calories
+150 × 4 =
+600
+calories in this
+example bag
+Calories per serving
+× servings eaten = calories eaten
+Illustrative numbers, calculated from the label.
+calorie genius
+03 / 06
+
+PHOTO 04
+========================
+FOOD, EXPLAINED
+Eating a different
+amount?
+Use the same units to find your servings.
+EXAMPLE: YOU EAT 42g
+42g ÷ 28g
+= 1.5 servings
+Then use calories per serving:
+150 × 1.5 = 225
+That portion has 225 calories
+based on this example label.
+42g eaten ÷ 28g per serving = 1.5 servings
+calorie genius
+04 / 06
+
+PHOTO 05
+========================
+FOOD, EXPLAINED
+Serving size
+isn’t a target.
+It tells you what amount
+the label describes.
+It doesn’t tell you how
+much you should eat.
+Your portion can be smaller or larger.
+Match the calculation to the amount
+you actually eat.
+Source: FDA • Serving Size on the Nutrition Facts Label
+calorie genius
+05 / 06
+
+PHOTO 06
+========================
+FOOD, EXPLAINED
+Your next label
+check:
+01
+Check the serving size.
+What amount does one serving mean?
+02
+Check the calorie column.
+Per serving or per package?
+03
+Match it to your portion.
+Scale per-serving values to what you eat.
+SAVE FOR YOUR NEXT GROCERY SHOP
+Based on FDA guidance for US Nutrition Facts labels.
+Label formats vary by country.
+calorie genius
+06 / 06

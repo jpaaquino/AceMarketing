@@ -1,0 +1,62 @@
+{
+  "details": {
+    "id": "unsplash_IzusLoSbyjs",
+    "title": "white icing-covered cake",
+    "description": null,
+    "url": "https://images.unsplash.com/photo-1567168476342-a8a14c1eff16?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTM2NjgyfDB8MXxhbGx8fHx8fHx8fHwxNzk0OTE3ODI3fA&ixlib=rb-4.1.0&q=85",
+    "thumbnail": "https://images.unsplash.com/photo-1567168476342-a8a14c1eff16?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NjgyfDB8MXxhbGx8fHx8fHx8fHwxNzk0OTE3ODI3fA&ixlib=rb-4.1.0&q=80&w=1080",
+    "width": 4912,
+    "height": 7360,
+    "photographer": "Suhyeon Choi",
+    "photographer_url": "https://unsplash.com/@by_syeoni?utm_source=ace_digital_labs_content&utm_medium=referral",
+    "source": "Unsplash",
+    "license": "Free to use under Unsplash License",
+    "attribution_url": "https://unsplash.com/photos/white-icing-covered-cake-IzusLoSbyjs?utm_source=ace_digital_labs_content&utm_medium=referral",
+    "download_location": "https://api.unsplash.com/photos/IzusLoSbyjs/download?ixid=M3wxMTM2NjgyfDB8MXxhbGx8fHx8fHx8fHwxNzk0OTE3ODI3fA",
+    "tags": [
+      "birthday",
+      "white",
+      "party",
+      "red",
+      "wood",
+      "cake",
+      "strawberry",
+      "happy birthday",
+      "food",
+      "plant",
+      "birthday cake",
+      "fruit",
+      "dessert",
+      "meal",
+      "cream",
+      "sweets",
+      "dish",
+      "confectionery",
+      "creme",
+      "icing"
+    ]
+  },
+  "download": {
+    "success": true,
+    "message": "Image downloaded successfully to /Users/joaopauloaquino/Developer/AceDigitalLabs/AceMarketing/accounts/ace-digital-labs/content/ACE-001/assets/cake-suhyeon-choi.jpg",
+    "path": "/Users/joaopauloaquino/Developer/AceDigitalLabs/AceMarketing/accounts/ace-digital-labs/content/ACE-001/assets/cake-suhyeon-choi.jpg",
+    "size": 7044142,
+    "content_type": "image/jpeg"
+  },
+  "query": {
+    "id": "unsplash_IzusLoSbyjs",
+    "title": "Untitled",
+    "description": "white icing-covered cake",
+    "url": "https://images.unsplash.com/photo-1567168476342-a8a14c1eff16?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NjgyfDB8MXxzZWFyY2h8M3x8YmlydGhkYXklMjBjYWtlJTIwc3RyYXdiZXJyaWVzfGVufDB8fHx8MTc5NDkxNzc4Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+    "thumbnail": "https://images.unsplash.com/photo-1567168476342-a8a14c1eff16?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NjgyfDB8MXxzZWFyY2h8M3x8YmlydGhkYXklMjBjYWtlJTIwc3RyYXdiZXJyaWVzfGVufDB8fHx8MTc5NDkxNzc4Nnww&ixlib=rb-4.1.0&q=80&w=400",
+    "width": 4912,
+    "height": 7360,
+    "photographer": "Suhyeon Choi",
+    "photographer_url": "https://unsplash.com/@by_syeoni?utm_source=ace_digital_labs_content&utm_medium=referral",
+    "source": "Unsplash",
+    "license": "Free to use under Unsplash License",
+    "attribution_url": "https://unsplash.com/photos/white-icing-covered-cake-IzusLoSbyjs?utm_source=ace_digital_labs_content&utm_medium=referral",
+    "download_location": "https://api.unsplash.com/photos/IzusLoSbyjs/download?ixid=M3wxMTM2NjgyfDB8MXxzZWFyY2h8M3x8YmlydGhkYXklMjBjYWtlJTIwc3RyYXdiZXJyaWVzfGVufDB8fHx8MTc5NDkxNzc4Nnww",
+    "tags": []
+  }
+}

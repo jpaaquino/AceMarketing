@@ -1,0 +1,15 @@
+{
+  "checked": "2026-12-06",
+  "sources": [
+    {
+      "name": "Quaker peanut butter overnight oats",
+      "url": "https://www.quakeroats.com/sites/quakeroats.com/files/pdf/quaker-peanut-butter-overnight-oats.pdf",
+      "verified_facts": "Published oats, yogurt, milk and peanut-butter combination with overnight refrigeration. Our amounts and banana are an original adaptation, not the manufacturer recipe or a kitchen-tested recipe."
+    },
+    {
+      "name": "Chobani plain nonfat Greek yogurt",
+      "url": "https://chobani.com/products/yogurt-greek-nonfat-plain-large-size-tub",
+      "verified_facts": "Reference label per 170g: 90 calories, 16g protein, 6g carbohydrate, 0g fat. Product-specific input; other yogurts vary."
+    }
+  ]
+}

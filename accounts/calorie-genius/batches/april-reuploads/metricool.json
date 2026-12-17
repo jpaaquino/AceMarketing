@@ -1,0 +1,719 @@
+[
+  {
+    "item": "CG-033",
+    "postId": 466172119,
+    "uuid": "-5367362173544870134",
+    "planner": "https://app.metricool.com/planner/calendar?blogId=8605074&openWithPostUuid=-5367362173544870134",
+    "publicationDate": {
+      "dateTime": "2026-12-21T18:00:00",
+      "timezone": "Europe/Madrid"
+    },
+    "title": "Calorie Genius on iOS",
+    "status": "PENDING",
+    "autoPublish": true,
+    "network": "tiktok",
+    "handle": "@calorie.genius.app",
+    "privacy": "PUBLIC_TO_EVERYONE",
+    "ownBrand": true,
+    "mediaChecks": [
+      "exact"
+    ]
+  },
+  {
+    "item": "CG-034",
+    "postId": 466172289,
+    "uuid": "-617555813937035899",
+    "planner": "https://app.metricool.com/planner/calendar?blogId=8605074&openWithPostUuid=-617555813937035899",
+    "publicationDate": {
+      "dateTime": "2026-12-22T18:00:00",
+      "timezone": "Europe/Madrid"
+    },
+    "title": "A look inside Calorie Genius",
+    "status": "PENDING",
+    "autoPublish": true,
+    "network": "tiktok",
+    "handle": "@calorie.genius.app",
+    "privacy": "PUBLIC_TO_EVERYONE",
+    "ownBrand": true,
+    "mediaChecks": [
+      "exact"
+    ]
+  },
+  {
+    "item": "CG-035",
+    "postId": 466172300,
+    "uuid": "7010928482097187661",
+    "planner": "https://app.metricool.com/planner/calendar?blogId=8605074&openWithPostUuid=7010928482097187661",
+    "publicationDate": {
+      "dateTime": "2026-12-23T18:00:00",
+      "timezone": "Europe/Madrid"
+    },
+    "title": "Logging a meal by typing it out",
+    "status": "PENDING",
+    "autoPublish": true,
+    "network": "tiktok",
+    "handle": "@calorie.genius.app",
+    "privacy": "PUBLIC_TO_EVERYONE",
+    "ownBrand": true,
+    "mediaChecks": [
+      "exact"
+    ]
+  },
+  {
+    "item": "CG-036",
+    "postId": 466172313,
+    "uuid": "1448159466649374074",
+    "planner": "https://app.metricool.com/planner/calendar?blogId=8605074&openWithPostUuid=1448159466649374074",
+    "publicationDate": {
+      "dateTime": "2026-12-24T18:00:00",
+      "timezone": "Europe/Madrid"
+    },
+    "title": "Logging a meal from a photo",
+    "status": "PENDING",
+    "autoPublish": true,
+    "network": "tiktok",
+    "handle": "@calorie.genius.app",
+    "privacy": "PUBLIC_TO_EVERYONE",
+    "ownBrand": true,
+    "mediaChecks": [
+      "exact"
+    ]
+  },
+  {
+    "item": "CG-037",
+    "postId": 466172320,
+    "uuid": "-1549251193269566923",
+    "planner": "https://app.metricool.com/planner/calendar?blogId=8605074&openWithPostUuid=-1549251193269566923",
+    "publicationDate": {
+      "dateTime": "2026-12-25T18:00:00",
+      "timezone": "Europe/Madrid"
+    },
+    "title": "A closer look at the food log",
+    "status": "PENDING",
+    "autoPublish": true,
+    "network": "tiktok",
+    "handle": "@calorie.genius.app",
+    "privacy": "PUBLIC_TO_EVERYONE",
+    "ownBrand": true,
+    "mediaChecks": [
+      "exact"
+    ]
+  },
+  {
+    "item": "CG-038",
+    "postId": 466172332,
+    "uuid": "4246066895578353125",
+    "planner": "https://app.metricool.com/planner/calendar?blogId=8605074&openWithPostUuid=4246066895578353125",
+    "publicationDate": {
+      "dateTime": "2026-12-26T18:00:00",
+      "timezone": "Europe/Madrid"
+    },
+    "title": "Calorie Genius in action",
+    "status": "PENDING",
+    "autoPublish": true,
+    "network": "tiktok",
+    "handle": "@calorie.genius.app",
+    "privacy": "PUBLIC_TO_EVERYONE",
+    "ownBrand": true,
+    "mediaChecks": [
+      "exact"
+    ]
+  },
+  {
+    "item": "CG-039",
+    "postId": 466172341,
+    "uuid": "2142904219432733300",
+    "planner": "https://app.metricool.com/planner/calendar?blogId=8605074&openWithPostUuid=2142904219432733300",
+    "publicationDate": {
+      "dateTime": "2026-12-27T18:00:00",
+      "timezone": "Europe/Madrid"
+    },
+    "title": "Can you guess the calories?",
+    "status": "PENDING",
+    "autoPublish": true,
+    "network": "tiktok",
+    "handle": "@calorie.genius.app",
+    "privacy": "PUBLIC_TO_EVERYONE",
+    "ownBrand": true,
+    "mediaChecks": [
+      "exact"
+    ]
+  },
+  {
+    "item": "CG-040",
+    "postId": 466172885,
+    "uuid": "-8970019454209406634",
+    "planner": "https://app.metricool.com/planner/calendar?blogId=8605074&openWithPostUuid=-8970019454209406634",
+    "publicationDate": {
+      "dateTime": "2026-12-28T18:00:00",
+      "timezone": "Europe/Madrid"
+    },
+    "title": "Eating out and tracking macros",
+    "status": "PENDING",
+    "autoPublish": true,
+    "network": "tiktok",
+    "handle": "@calorie.genius.app",
+    "privacy": "PUBLIC_TO_EVERYONE",
+    "ownBrand": true,
+    "mediaChecks": [
+      "exact"
+    ]
+  },
+  {
+    "item": "CG-041",
+    "postId": 466172279,
+    "uuid": "6644075363356200378",
+    "planner": "https://app.metricool.com/planner/calendar?blogId=8605074&openWithPostUuid=6644075363356200378",
+    "publicationDate": {
+      "dateTime": "2026-12-29T18:00:00",
+      "timezone": "Europe/Madrid"
+    },
+    "title": "Five habits for a consistent routine",
+    "status": "PENDING",
+    "autoPublish": true,
+    "network": "tiktok",
+    "handle": "@calorie.genius.app",
+    "privacy": "PUBLIC_TO_EVERYONE",
+    "ownBrand": true,
+    "mediaChecks": [
+      0.11,
+      "exact",
+      0.13,
+      "exact",
+      0.08,
+      "exact"
+    ]
+  },
+  {
+    "item": "CG-042",
+    "postId": 466172902,
+    "uuid": "1210518893857555705",
+    "planner": "https://app.metricool.com/planner/calendar?blogId=8605074&openWithPostUuid=1210518893857555705",
+    "publicationDate": {
+      "dateTime": "2026-12-30T18:00:00",
+      "timezone": "Europe/Madrid"
+    },
+    "title": "Tracking macros at the table",
+    "status": "PENDING",
+    "autoPublish": true,
+    "network": "tiktok",
+    "handle": "@calorie.genius.app",
+    "privacy": "PUBLIC_TO_EVERYONE",
+    "ownBrand": true,
+    "mediaChecks": [
+      "exact"
+    ]
+  },
+  {
+    "item": "CG-043",
+    "postId": 466172920,
+    "uuid": "4538401081647906973",
+    "planner": "https://app.metricool.com/planner/calendar?blogId=8605074&openWithPostUuid=4538401081647906973",
+    "publicationDate": {
+      "dateTime": "2026-12-31T18:00:00",
+      "timezone": "Europe/Madrid"
+    },
+    "title": "Breakfast ideas for cold mornings",
+    "status": "PENDING",
+    "autoPublish": true,
+    "network": "tiktok",
+    "handle": "@calorie.genius.app",
+    "privacy": "PUBLIC_TO_EVERYONE",
+    "ownBrand": true,
+    "mediaChecks": [
+      0.09,
+      "exact",
+      0.11,
+      "exact"
+    ]
+  },
+  {
+    "item": "CG-044",
+    "postId": 466173129,
+    "uuid": "839742278161614620",
+    "planner": "https://app.metricool.com/planner/calendar?blogId=8605074&openWithPostUuid=839742278161614620",
+    "publicationDate": {
+      "dateTime": "2027-01-01T18:00:00",
+      "timezone": "Europe/Madrid"
+    },
+    "title": "From the plate to the food log",
+    "status": "PENDING",
+    "autoPublish": true,
+    "network": "tiktok",
+    "handle": "@calorie.genius.app",
+    "privacy": "PUBLIC_TO_EVERYONE",
+    "ownBrand": true,
+    "mediaChecks": [
+      "exact"
+    ]
+  },
+  {
+    "item": "CG-045",
+    "postId": 466173153,
+    "uuid": "-967221464094390543",
+    "planner": "https://app.metricool.com/planner/calendar?blogId=8605074&openWithPostUuid=-967221464094390543",
+    "publicationDate": {
+      "dateTime": "2027-01-02T18:00:00",
+      "timezone": "Europe/Madrid"
+    },
+    "title": "Four breakfast ideas",
+    "status": "PENDING",
+    "autoPublish": true,
+    "network": "tiktok",
+    "handle": "@calorie.genius.app",
+    "privacy": "PUBLIC_TO_EVERYONE",
+    "ownBrand": true,
+    "mediaChecks": [
+      "exact",
+      "exact",
+      "exact",
+      "exact",
+      0.12
+    ]
+  },
+  {
+    "item": "CG-046",
+    "postId": 466173770,
+    "uuid": "4862407381012467458",
+    "planner": "https://app.metricool.com/planner/calendar?blogId=8605074&openWithPostUuid=4862407381012467458",
+    "publicationDate": {
+      "dateTime": "2027-01-03T18:00:00",
+      "timezone": "Europe/Madrid"
+    },
+    "title": "Logging food on your phone",
+    "status": "PENDING",
+    "autoPublish": true,
+    "network": "tiktok",
+    "handle": "@calorie.genius.app",
+    "privacy": "PUBLIC_TO_EVERYONE",
+    "ownBrand": true,
+    "mediaChecks": [
+      "exact"
+    ]
+  },
+  {
+    "item": "CG-047",
+    "postId": 466173785,
+    "uuid": "3025544326342331550",
+    "planner": "https://app.metricool.com/planner/calendar?blogId=8605074&openWithPostUuid=3025544326342331550",
+    "publicationDate": {
+      "dateTime": "2027-01-04T18:00:00",
+      "timezone": "Europe/Madrid"
+    },
+    "title": "Start with one habit",
+    "status": "PENDING",
+    "autoPublish": true,
+    "network": "tiktok",
+    "handle": "@calorie.genius.app",
+    "privacy": "PUBLIC_TO_EVERYONE",
+    "ownBrand": true,
+    "mediaChecks": [
+      "exact"
+    ]
+  },
+  {
+    "item": "CG-048",
+    "postId": 466173844,
+    "uuid": "-7690355213211250902",
+    "planner": "https://app.metricool.com/planner/calendar?blogId=8605074&openWithPostUuid=-7690355213211250902",
+    "publicationDate": {
+      "dateTime": "2027-01-05T18:00:00",
+      "timezone": "Europe/Madrid"
+    },
+    "title": "Lunch ideas for the week",
+    "status": "PENDING",
+    "autoPublish": true,
+    "network": "tiktok",
+    "handle": "@calorie.genius.app",
+    "privacy": "PUBLIC_TO_EVERYONE",
+    "ownBrand": true,
+    "mediaChecks": [
+      "exact",
+      0.1,
+      0.14,
+      0.14,
+      "exact",
+      0.15
+    ]
+  },
+  {
+    "item": "CG-049",
+    "postId": 466174048,
+    "uuid": "-8209023944413132853",
+    "planner": "https://app.metricool.com/planner/calendar?blogId=8605074&openWithPostUuid=-8209023944413132853",
+    "publicationDate": {
+      "dateTime": "2027-01-06T18:00:00",
+      "timezone": "Europe/Madrid"
+    },
+    "title": "Counting calories with Calorie Genius",
+    "status": "PENDING",
+    "autoPublish": true,
+    "network": "tiktok",
+    "handle": "@calorie.genius.app",
+    "privacy": "PUBLIC_TO_EVERYONE",
+    "ownBrand": true,
+    "mediaChecks": [
+      "exact"
+    ]
+  },
+  {
+    "item": "CG-050",
+    "postId": 466174390,
+    "uuid": "-8355887472945249908",
+    "planner": "https://app.metricool.com/planner/calendar?blogId=8605074&openWithPostUuid=-8355887472945249908",
+    "publicationDate": {
+      "dateTime": "2027-01-07T18:00:00",
+      "timezone": "Europe/Madrid"
+    },
+    "title": "A simpler food log",
+    "status": "PENDING",
+    "autoPublish": true,
+    "network": "tiktok",
+    "handle": "@calorie.genius.app",
+    "privacy": "PUBLIC_TO_EVERYONE",
+    "ownBrand": true,
+    "mediaChecks": [
+      "exact"
+    ]
+  },
+  {
+    "item": "CG-051",
+    "postId": 466174404,
+    "uuid": "-2662949064962849857",
+    "planner": "https://app.metricool.com/planner/calendar?blogId=8605074&openWithPostUuid=-2662949064962849857",
+    "publicationDate": {
+      "dateTime": "2027-01-08T18:00:00",
+      "timezone": "Europe/Madrid"
+    },
+    "title": "When the calorie estimate surprises you",
+    "status": "PENDING",
+    "autoPublish": true,
+    "network": "tiktok",
+    "handle": "@calorie.genius.app",
+    "privacy": "PUBLIC_TO_EVERYONE",
+    "ownBrand": true,
+    "mediaChecks": [
+      "exact"
+    ]
+  },
+  {
+    "item": "CG-052",
+    "postId": 466174848,
+    "uuid": "4618020868282601189",
+    "planner": "https://app.metricool.com/planner/calendar?blogId=8605074&openWithPostUuid=4618020868282601189",
+    "publicationDate": {
+      "dateTime": "2027-01-09T18:00:00",
+      "timezone": "Europe/Madrid"
+    },
+    "title": "Breakfast ideas for bulking",
+    "status": "PENDING",
+    "autoPublish": true,
+    "network": "tiktok",
+    "handle": "@calorie.genius.app",
+    "privacy": "PUBLIC_TO_EVERYONE",
+    "ownBrand": true,
+    "mediaChecks": [
+      0.21,
+      0.12,
+      0.12,
+      0.13,
+      0.07
+    ]
+  },
+  {
+    "item": "CG-053",
+    "postId": 466174868,
+    "uuid": "-2067488678383498923",
+    "planner": "https://app.metricool.com/planner/calendar?blogId=8605074&openWithPostUuid=-2067488678383498923",
+    "publicationDate": {
+      "dateTime": "2027-01-10T18:00:00",
+      "timezone": "Europe/Madrid"
+    },
+    "title": "Tracking a meal with AI",
+    "status": "PENDING",
+    "autoPublish": true,
+    "network": "tiktok",
+    "handle": "@calorie.genius.app",
+    "privacy": "PUBLIC_TO_EVERYONE",
+    "ownBrand": true,
+    "mediaChecks": [
+      "exact"
+    ]
+  },
+  {
+    "item": "CG-054",
+    "postId": 466175347,
+    "uuid": "-8581124385539603019",
+    "planner": "https://app.metricool.com/planner/calendar?blogId=8605074&openWithPostUuid=-8581124385539603019",
+    "publicationDate": {
+      "dateTime": "2027-01-11T18:00:00",
+      "timezone": "Europe/Madrid"
+    },
+    "title": "How I log my meals",
+    "status": "PENDING",
+    "autoPublish": true,
+    "network": "tiktok",
+    "handle": "@calorie.genius.app",
+    "privacy": "PUBLIC_TO_EVERYONE",
+    "ownBrand": true,
+    "mediaChecks": [
+      "exact"
+    ]
+  },
+  {
+    "item": "CG-055",
+    "postId": 466175364,
+    "uuid": "5770907359060577988",
+    "planner": "https://app.metricool.com/planner/calendar?blogId=8605074&openWithPostUuid=5770907359060577988",
+    "publicationDate": {
+      "dateTime": "2027-01-12T18:00:00",
+      "timezone": "Europe/Madrid"
+    },
+    "title": "A restaurant meal in the food log",
+    "status": "PENDING",
+    "autoPublish": true,
+    "network": "tiktok",
+    "handle": "@calorie.genius.app",
+    "privacy": "PUBLIC_TO_EVERYONE",
+    "ownBrand": true,
+    "mediaChecks": [
+      "exact"
+    ]
+  },
+  {
+    "item": "CG-056",
+    "postId": 466175501,
+    "uuid": "6942879060902824385",
+    "planner": "https://app.metricool.com/planner/calendar?blogId=8605074&openWithPostUuid=6942879060902824385",
+    "publicationDate": {
+      "dateTime": "2027-01-13T18:00:00",
+      "timezone": "Europe/Madrid"
+    },
+    "title": "A quick way to track macros",
+    "status": "PENDING",
+    "autoPublish": true,
+    "network": "tiktok",
+    "handle": "@calorie.genius.app",
+    "privacy": "PUBLIC_TO_EVERYONE",
+    "ownBrand": true,
+    "mediaChecks": [
+      "exact"
+    ]
+  },
+  {
+    "item": "CG-057",
+    "postId": 466176017,
+    "uuid": "-6225196797389484730",
+    "planner": "https://app.metricool.com/planner/calendar?blogId=8605074&openWithPostUuid=-6225196797389484730",
+    "publicationDate": {
+      "dateTime": "2027-01-14T18:00:00",
+      "timezone": "Europe/Madrid"
+    },
+    "title": "My food tracking routine",
+    "status": "PENDING",
+    "autoPublish": true,
+    "network": "tiktok",
+    "handle": "@calorie.genius.app",
+    "privacy": "PUBLIC_TO_EVERYONE",
+    "ownBrand": true,
+    "mediaChecks": [
+      0.13,
+      0.21,
+      0.15,
+      0.09
+    ]
+  },
+  {
+    "item": "CG-058",
+    "postId": 466176040,
+    "uuid": "-5554048778861263267",
+    "planner": "https://app.metricool.com/planner/calendar?blogId=8605074&openWithPostUuid=-5554048778861263267",
+    "publicationDate": {
+      "dateTime": "2027-01-15T18:00:00",
+      "timezone": "Europe/Madrid"
+    },
+    "title": "Tracking a restaurant meal",
+    "status": "PENDING",
+    "autoPublish": true,
+    "network": "tiktok",
+    "handle": "@calorie.genius.app",
+    "privacy": "PUBLIC_TO_EVERYONE",
+    "ownBrand": true,
+    "mediaChecks": [
+      "exact"
+    ]
+  },
+  {
+    "item": "CG-059",
+    "postId": 466176643,
+    "uuid": "6805862286120010870",
+    "planner": "https://app.metricool.com/planner/calendar?blogId=8605074&openWithPostUuid=6805862286120010870",
+    "publicationDate": {
+      "dateTime": "2027-01-16T18:00:00",
+      "timezone": "Europe/Madrid"
+    },
+    "title": "A day of nutrition tracking",
+    "status": "PENDING",
+    "autoPublish": true,
+    "network": "tiktok",
+    "handle": "@calorie.genius.app",
+    "privacy": "PUBLIC_TO_EVERYONE",
+    "ownBrand": true,
+    "mediaChecks": [
+      "exact"
+    ]
+  },
+  {
+    "item": "CG-060",
+    "postId": 466176678,
+    "uuid": "-7704254481572674659",
+    "planner": "https://app.metricool.com/planner/calendar?blogId=8605074&openWithPostUuid=-7704254481572674659",
+    "publicationDate": {
+      "dateTime": "2027-01-17T18:00:00",
+      "timezone": "Europe/Madrid"
+    },
+    "title": "My meal tracking setup",
+    "status": "PENDING",
+    "autoPublish": true,
+    "network": "tiktok",
+    "handle": "@calorie.genius.app",
+    "privacy": "PUBLIC_TO_EVERYONE",
+    "ownBrand": true,
+    "mediaChecks": [
+      "exact",
+      0.31,
+      0.2,
+      0.15
+    ]
+  },
+  {
+    "item": "CG-061",
+    "postId": 466177247,
+    "uuid": "-7310562790655571327",
+    "planner": "https://app.metricool.com/planner/calendar?blogId=8605074&openWithPostUuid=-7310562790655571327",
+    "publicationDate": {
+      "dateTime": "2027-01-18T18:00:00",
+      "timezone": "Europe/Madrid"
+    },
+    "title": "Keeping up with a daily food log",
+    "status": "PENDING",
+    "autoPublish": true,
+    "network": "tiktok",
+    "handle": "@calorie.genius.app",
+    "privacy": "PUBLIC_TO_EVERYONE",
+    "ownBrand": true,
+    "mediaChecks": [
+      0.2,
+      0.21,
+      0.18,
+      0.23
+    ]
+  },
+  {
+    "item": "CG-062",
+    "postId": 466177744,
+    "uuid": "-413340106851988861",
+    "planner": "https://app.metricool.com/planner/calendar?blogId=8605074&openWithPostUuid=-413340106851988861",
+    "publicationDate": {
+      "dateTime": "2027-01-19T18:00:00",
+      "timezone": "Europe/Madrid"
+    },
+    "title": "From food scale to food log",
+    "status": "PENDING",
+    "autoPublish": true,
+    "network": "tiktok",
+    "handle": "@calorie.genius.app",
+    "privacy": "PUBLIC_TO_EVERYONE",
+    "ownBrand": true,
+    "mediaChecks": [
+      "exact"
+    ]
+  },
+  {
+    "item": "CG-063",
+    "postId": 466178544,
+    "uuid": "-7688314761922327574",
+    "planner": "https://app.metricool.com/planner/calendar?blogId=8605074&openWithPostUuid=-7688314761922327574",
+    "publicationDate": {
+      "dateTime": "2027-01-20T18:00:00",
+      "timezone": "Europe/Madrid"
+    },
+    "title": "A closer look at tracking progress",
+    "status": "PENDING",
+    "autoPublish": true,
+    "network": "tiktok",
+    "handle": "@calorie.genius.app",
+    "privacy": "PUBLIC_TO_EVERYONE",
+    "ownBrand": true,
+    "mediaChecks": [
+      0.11,
+      0.2,
+      0.2,
+      0.27
+    ]
+  },
+  {
+    "item": "CG-064",
+    "postId": 466178568,
+    "uuid": "3415601451709779335",
+    "planner": "https://app.metricool.com/planner/calendar?blogId=8605074&openWithPostUuid=3415601451709779335",
+    "publicationDate": {
+      "dateTime": "2027-01-21T18:00:00",
+      "timezone": "Europe/Madrid"
+    },
+    "title": "What helped me stay consistent",
+    "status": "PENDING",
+    "autoPublish": true,
+    "network": "tiktok",
+    "handle": "@calorie.genius.app",
+    "privacy": "PUBLIC_TO_EVERYONE",
+    "ownBrand": true,
+    "mediaChecks": [
+      "exact"
+    ]
+  },
+  {
+    "item": "CG-065",
+    "postId": 466179013,
+    "uuid": "-8108251686061192849",
+    "planner": "https://app.metricool.com/planner/calendar?blogId=8605074&openWithPostUuid=-8108251686061192849",
+    "publicationDate": {
+      "dateTime": "2027-01-22T18:00:00",
+      "timezone": "Europe/Madrid"
+    },
+    "title": "Breakfast inspiration",
+    "status": "PENDING",
+    "autoPublish": true,
+    "network": "tiktok",
+    "handle": "@calorie.genius.app",
+    "privacy": "PUBLIC_TO_EVERYONE",
+    "ownBrand": true,
+    "mediaChecks": [
+      0.11,
+      0.1,
+      0.11,
+      0.13,
+      0.15
+    ]
+  },
+  {
+    "item": "CG-066",
+    "postId": 466179034,
+    "uuid": "-2377569376536277941",
+    "planner": "https://app.metricool.com/planner/calendar?blogId=8605074&openWithPostUuid=-2377569376536277941",
+    "publicationDate": {
+      "dateTime": "2027-01-23T18:00:00",
+      "timezone": "Europe/Madrid"
+    },
+    "title": "Tracking macros on a laptop",
+    "status": "PENDING",
+    "autoPublish": true,
+    "network": "tiktok",
+    "handle": "@calorie.genius.app",
+    "privacy": "PUBLIC_TO_EVERYONE",
+    "ownBrand": true,
+    "mediaChecks": [
+      "exact"
+    ]
+  }
+]

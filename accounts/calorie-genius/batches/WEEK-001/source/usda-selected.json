@@ -1,0 +1,813 @@
+{
+  "source": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+  "dataset": "SR Legacy 2018",
+  "retrieved": "2026-12-06",
+  "foods": {
+    "168462": {
+      "id": 168462,
+      "description": "Spinach, raw",
+      "per_100g": {
+        "protein_g": 2.86,
+        "fat_g": 0.39,
+        "carbs_g": 3.63,
+        "kcal": 23.0
+      },
+      "portions": [
+        {
+          "id": "83132",
+          "fdc_id": "168462",
+          "seq_num": "1",
+          "amount": "1",
+          "measure_unit_id": "9999",
+          "portion_description": "",
+          "modifier": "cup",
+          "gram_weight": "30",
+          "data_points": "",
+          "footnote": "",
+          "min_year_acquired": ""
+        },
+        {
+          "id": "83133",
+          "fdc_id": "168462",
+          "seq_num": "2",
+          "amount": "1",
+          "measure_unit_id": "9999",
+          "portion_description": "",
+          "modifier": "bunch",
+          "gram_weight": "340",
+          "data_points": "",
+          "footnote": "",
+          "min_year_acquired": ""
+        },
+        {
+          "id": "83134",
+          "fdc_id": "168462",
+          "seq_num": "3",
+          "amount": "1",
+          "measure_unit_id": "9999",
+          "portion_description": "",
+          "modifier": "leaf",
+          "gram_weight": "10",
+          "data_points": "",
+          "footnote": "",
+          "min_year_acquired": ""
+        },
+        {
+          "id": "83135",
+          "fdc_id": "168462",
+          "seq_num": "4",
+          "amount": "1",
+          "measure_unit_id": "9999",
+          "portion_description": "",
+          "modifier": "package (10 oz)",
+          "gram_weight": "284",
+          "data_points": "",
+          "footnote": "",
+          "min_year_acquired": ""
+        }
+      ]
+    },
+    "168877": {
+      "id": 168877,
+      "description": "Rice, white, long-grain, regular, raw, enriched",
+      "per_100g": {
+        "fat_g": 0.66,
+        "carbs_g": 79.95,
+        "kcal": 365.0,
+        "protein_g": 7.13
+      },
+      "portions": [
+        {
+          "id": "83927",
+          "fdc_id": "168877",
+          "seq_num": "1",
+          "amount": "1",
+          "measure_unit_id": "9999",
+          "portion_description": "",
+          "modifier": "cup",
+          "gram_weight": "185",
+          "data_points": "",
+          "footnote": "",
+          "min_year_acquired": ""
+        }
+      ]
+    },
+    "168878": {
+      "id": 168878,
+      "description": "Rice, white, long-grain, regular, enriched, cooked",
+      "per_100g": {
+        "protein_g": 2.69,
+        "fat_g": 0.28,
+        "carbs_g": 28.17,
+        "kcal": 130.0
+      },
+      "portions": [
+        {
+          "id": "83928",
+          "fdc_id": "168878",
+          "seq_num": "1",
+          "amount": "1",
+          "measure_unit_id": "9999",
+          "portion_description": "",
+          "modifier": "cup",
+          "gram_weight": "158",
+          "data_points": "",
+          "footnote": "",
+          "min_year_acquired": ""
+        }
+      ]
+    },
+    "170457": {
+      "id": 170457,
+      "description": "Tomatoes, red, ripe, raw, year round average",
+      "per_100g": {
+        "carbs_g": 3.89,
+        "kcal": 18.0,
+        "fat_g": 0.2,
+        "protein_g": 0.88
+      },
+      "portions": [
+        {
+          "id": "86681",
+          "fdc_id": "170457",
+          "seq_num": "1",
+          "amount": "1",
+          "measure_unit_id": "9999",
+          "portion_description": "",
+          "modifier": "cup cherry tomatoes",
+          "gram_weight": "149",
+          "data_points": "",
+          "footnote": "",
+          "min_year_acquired": ""
+        },
+        {
+          "id": "86682",
+          "fdc_id": "170457",
+          "seq_num": "2",
+          "amount": "1",
+          "measure_unit_id": "9999",
+          "portion_description": "",
+          "modifier": "cup, chopped or sliced",
+          "gram_weight": "180",
+          "data_points": "",
+          "footnote": "",
+          "min_year_acquired": ""
+        },
+        {
+          "id": "86683",
+          "fdc_id": "170457",
+          "seq_num": "3",
+          "amount": "1",
+          "measure_unit_id": "9999",
+          "portion_description": "",
+          "modifier": "Italian tomato",
+          "gram_weight": "62",
+          "data_points": "",
+          "footnote": "",
+          "min_year_acquired": ""
+        },
+        {
+          "id": "86684",
+          "fdc_id": "170457",
+          "seq_num": "4",
+          "amount": "1",
+          "measure_unit_id": "9999",
+          "portion_description": "",
+          "modifier": "cherry",
+          "gram_weight": "17",
+          "data_points": "",
+          "footnote": "",
+          "min_year_acquired": ""
+        },
+        {
+          "id": "86685",
+          "fdc_id": "170457",
+          "seq_num": "5",
+          "amount": "1",
+          "measure_unit_id": "9999",
+          "portion_description": "",
+          "modifier": "large whole (3\" dia)",
+          "gram_weight": "182",
+          "data_points": "",
+          "footnote": "",
+          "min_year_acquired": ""
+        },
+        {
+          "id": "86686",
+          "fdc_id": "170457",
+          "seq_num": "6",
+          "amount": "1",
+          "measure_unit_id": "9999",
+          "portion_description": "",
+          "modifier": "medium whole (2-3/5\" dia)",
+          "gram_weight": "123",
+          "data_points": "",
+          "footnote": "",
+          "min_year_acquired": ""
+        },
+        {
+          "id": "86687",
+          "fdc_id": "170457",
+          "seq_num": "7",
+          "amount": "1",
+          "measure_unit_id": "9999",
+          "portion_description": "",
+          "modifier": "slice, medium (1/4\" thick)",
+          "gram_weight": "20",
+          "data_points": "",
+          "footnote": "",
+          "min_year_acquired": ""
+        },
+        {
+          "id": "86688",
+          "fdc_id": "170457",
+          "seq_num": "8",
+          "amount": "1",
+          "measure_unit_id": "9999",
+          "portion_description": "",
+          "modifier": "plum tomato",
+          "gram_weight": "62",
+          "data_points": "",
+          "footnote": "",
+          "min_year_acquired": ""
+        },
+        {
+          "id": "86689",
+          "fdc_id": "170457",
+          "seq_num": "9",
+          "amount": "1",
+          "measure_unit_id": "9999",
+          "portion_description": "",
+          "modifier": "small whole (2-2/5\" dia)",
+          "gram_weight": "91",
+          "data_points": "",
+          "footnote": "",
+          "min_year_acquired": ""
+        },
+        {
+          "id": "86690",
+          "fdc_id": "170457",
+          "seq_num": "10",
+          "amount": "1",
+          "measure_unit_id": "9999",
+          "portion_description": "",
+          "modifier": "slice, thick/large (1/2\" thick)",
+          "gram_weight": "27",
+          "data_points": "",
+          "footnote": "",
+          "min_year_acquired": ""
+        },
+        {
+          "id": "86691",
+          "fdc_id": "170457",
+          "seq_num": "11",
+          "amount": "1",
+          "measure_unit_id": "9999",
+          "portion_description": "",
+          "modifier": "wedge (1/4 of medium tomato)",
+          "gram_weight": "31",
+          "data_points": "",
+          "footnote": "",
+          "min_year_acquired": ""
+        },
+        {
+          "id": "86692",
+          "fdc_id": "170457",
+          "seq_num": "12",
+          "amount": "1",
+          "measure_unit_id": "9999",
+          "portion_description": "",
+          "modifier": "slice, thin/small",
+          "gram_weight": "15",
+          "data_points": "",
+          "footnote": "",
+          "min_year_acquired": ""
+        },
+        {
+          "id": "86693",
+          "fdc_id": "170457",
+          "seq_num": "13",
+          "amount": "1",
+          "measure_unit_id": "9999",
+          "portion_description": "",
+          "modifier": "NLEA serving",
+          "gram_weight": "148",
+          "data_points": "",
+          "footnote": "",
+          "min_year_acquired": ""
+        }
+      ]
+    },
+    "170872": {
+      "id": 170872,
+      "description": "Milk, lowfat, fluid, 1% milkfat, with added vitamin A and vitamin D",
+      "per_100g": {
+        "protein_g": 3.37,
+        "fat_g": 0.97,
+        "carbs_g": 4.99,
+        "kcal": 42.0
+      },
+      "portions": [
+        {
+          "id": "87459",
+          "fdc_id": "170872",
+          "seq_num": "1",
+          "amount": "1",
+          "measure_unit_id": "9999",
+          "portion_description": "",
+          "modifier": "cup",
+          "gram_weight": "244",
+          "data_points": "",
+          "footnote": "",
+          "min_year_acquired": ""
+        },
+        {
+          "id": "87460",
+          "fdc_id": "170872",
+          "seq_num": "2",
+          "amount": "1",
+          "measure_unit_id": "9999",
+          "portion_description": "",
+          "modifier": "fl oz",
+          "gram_weight": "30.5",
+          "data_points": "",
+          "footnote": "",
+          "min_year_acquired": ""
+        },
+        {
+          "id": "87461",
+          "fdc_id": "170872",
+          "seq_num": "3",
+          "amount": "1",
+          "measure_unit_id": "9999",
+          "portion_description": "",
+          "modifier": "quart",
+          "gram_weight": "976",
+          "data_points": "",
+          "footnote": "",
+          "min_year_acquired": ""
+        }
+      ]
+    },
+    "171413": {
+      "id": 171413,
+      "description": "Oil, olive, salad or cooking",
+      "per_100g": {
+        "fat_g": 100.0,
+        "carbs_g": 0.0,
+        "kcal": 884.0,
+        "protein_g": 0.0
+      },
+      "portions": [
+        {
+          "id": "88667",
+          "fdc_id": "171413",
+          "seq_num": "1",
+          "amount": "1",
+          "measure_unit_id": "9999",
+          "portion_description": "",
+          "modifier": "tablespoon",
+          "gram_weight": "13.5",
+          "data_points": "",
+          "footnote": "",
+          "min_year_acquired": ""
+        },
+        {
+          "id": "88668",
+          "fdc_id": "171413",
+          "seq_num": "2",
+          "amount": "1",
+          "measure_unit_id": "9999",
+          "portion_description": "",
+          "modifier": "cup",
+          "gram_weight": "216",
+          "data_points": "",
+          "footnote": "",
+          "min_year_acquired": ""
+        },
+        {
+          "id": "88669",
+          "fdc_id": "171413",
+          "seq_num": "3",
+          "amount": "1",
+          "measure_unit_id": "9999",
+          "portion_description": "",
+          "modifier": "tsp",
+          "gram_weight": "4.5",
+          "data_points": "",
+          "footnote": "",
+          "min_year_acquired": ""
+        }
+      ]
+    },
+    "171477": {
+      "id": 171477,
+      "description": "Chicken, broilers or fryers, breast, meat only, cooked, roasted",
+      "per_100g": {
+        "fat_g": 3.57,
+        "carbs_g": 0.0,
+        "kcal": 165.0,
+        "protein_g": 31.02
+      },
+      "portions": [
+        {
+          "id": "88817",
+          "fdc_id": "171477",
+          "seq_num": "1",
+          "amount": "1",
+          "measure_unit_id": "9999",
+          "portion_description": "",
+          "modifier": "cup, chopped or diced",
+          "gram_weight": "140",
+          "data_points": "",
+          "footnote": "",
+          "min_year_acquired": ""
+        },
+        {
+          "id": "88818",
+          "fdc_id": "171477",
+          "seq_num": "2",
+          "amount": "1",
+          "measure_unit_id": "9999",
+          "portion_description": "",
+          "modifier": "unit (yield from 1 lb ready-to-cook chicken)",
+          "gram_weight": "52",
+          "data_points": "",
+          "footnote": "",
+          "min_year_acquired": ""
+        },
+        {
+          "id": "88819",
+          "fdc_id": "171477",
+          "seq_num": "3",
+          "amount": "0.5",
+          "measure_unit_id": "9999",
+          "portion_description": "",
+          "modifier": "breast, bone and skin removed",
+          "gram_weight": "86",
+          "data_points": "",
+          "footnote": "",
+          "min_year_acquired": ""
+        }
+      ]
+    },
+    "171688": {
+      "id": 171688,
+      "description": "Apples, raw, with skin (Includes foods for USDA's Food Distribution Program)",
+      "per_100g": {
+        "carbs_g": 13.81,
+        "kcal": 52.0,
+        "fat_g": 0.17,
+        "protein_g": 0.26
+      },
+      "portions": [
+        {
+          "id": "89190",
+          "fdc_id": "171688",
+          "seq_num": "1",
+          "amount": "1",
+          "measure_unit_id": "9999",
+          "portion_description": "",
+          "modifier": "cup, quartered or chopped",
+          "gram_weight": "125",
+          "data_points": "",
+          "footnote": "",
+          "min_year_acquired": ""
+        },
+        {
+          "id": "89191",
+          "fdc_id": "171688",
+          "seq_num": "2",
+          "amount": "1",
+          "measure_unit_id": "9999",
+          "portion_description": "",
+          "modifier": "cup slices",
+          "gram_weight": "109",
+          "data_points": "60",
+          "footnote": "",
+          "min_year_acquired": ""
+        },
+        {
+          "id": "89192",
+          "fdc_id": "171688",
+          "seq_num": "3",
+          "amount": "1",
+          "measure_unit_id": "9999",
+          "portion_description": "",
+          "modifier": "large (3-1/4\" dia)",
+          "gram_weight": "223",
+          "data_points": "113",
+          "footnote": "",
+          "min_year_acquired": ""
+        },
+        {
+          "id": "89193",
+          "fdc_id": "171688",
+          "seq_num": "4",
+          "amount": "1",
+          "measure_unit_id": "9999",
+          "portion_description": "",
+          "modifier": "medium (3\" dia)",
+          "gram_weight": "182",
+          "data_points": "113",
+          "footnote": "",
+          "min_year_acquired": ""
+        },
+        {
+          "id": "89194",
+          "fdc_id": "171688",
+          "seq_num": "5",
+          "amount": "1",
+          "measure_unit_id": "9999",
+          "portion_description": "",
+          "modifier": "small (2-3/4\" dia)",
+          "gram_weight": "149",
+          "data_points": "113",
+          "footnote": "",
+          "min_year_acquired": ""
+        },
+        {
+          "id": "89195",
+          "fdc_id": "171688",
+          "seq_num": "6",
+          "amount": "1",
+          "measure_unit_id": "9999",
+          "portion_description": "",
+          "modifier": "extra small (2-1/2\" dia)",
+          "gram_weight": "101",
+          "data_points": "",
+          "footnote": "",
+          "min_year_acquired": ""
+        },
+        {
+          "id": "89196",
+          "fdc_id": "171688",
+          "seq_num": "7",
+          "amount": "1",
+          "measure_unit_id": "9999",
+          "portion_description": "",
+          "modifier": "NLEA serving",
+          "gram_weight": "242",
+          "data_points": "",
+          "footnote": "",
+          "min_year_acquired": ""
+        }
+      ]
+    },
+    "173904": {
+      "id": 173904,
+      "description": "Cereals, oats, regular and quick, not fortified, dry",
+      "per_100g": {
+        "fat_g": 6.52,
+        "carbs_g": 67.7,
+        "kcal": 379.0,
+        "protein_g": 13.15
+      },
+      "portions": [
+        {
+          "id": "93454",
+          "fdc_id": "173904",
+          "seq_num": "1",
+          "amount": "1",
+          "measure_unit_id": "9999",
+          "portion_description": "",
+          "modifier": "cup",
+          "gram_weight": "81",
+          "data_points": "",
+          "footnote": "",
+          "min_year_acquired": ""
+        },
+        {
+          "id": "93455",
+          "fdc_id": "173904",
+          "seq_num": "2",
+          "amount": "0.33",
+          "measure_unit_id": "9999",
+          "portion_description": "",
+          "modifier": "cup",
+          "gram_weight": "27",
+          "data_points": "",
+          "footnote": "",
+          "min_year_acquired": ""
+        }
+      ]
+    },
+    "173944": {
+      "id": 173944,
+      "description": "Bananas, raw",
+      "per_100g": {
+        "carbs_g": 22.84,
+        "kcal": 89.0,
+        "protein_g": 1.09,
+        "fat_g": 0.33
+      },
+      "portions": [
+        {
+          "id": "93511",
+          "fdc_id": "173944",
+          "seq_num": "1",
+          "amount": "1",
+          "measure_unit_id": "9999",
+          "portion_description": "",
+          "modifier": "cup, mashed",
+          "gram_weight": "225",
+          "data_points": "",
+          "footnote": "",
+          "min_year_acquired": ""
+        },
+        {
+          "id": "93512",
+          "fdc_id": "173944",
+          "seq_num": "2",
+          "amount": "1",
+          "measure_unit_id": "9999",
+          "portion_description": "",
+          "modifier": "cup, sliced",
+          "gram_weight": "150",
+          "data_points": "",
+          "footnote": "",
+          "min_year_acquired": ""
+        },
+        {
+          "id": "93513",
+          "fdc_id": "173944",
+          "seq_num": "3",
+          "amount": "1",
+          "measure_unit_id": "9999",
+          "portion_description": "",
+          "modifier": "extra small (less than 6\" long)",
+          "gram_weight": "81",
+          "data_points": "",
+          "footnote": "",
+          "min_year_acquired": ""
+        },
+        {
+          "id": "93514",
+          "fdc_id": "173944",
+          "seq_num": "4",
+          "amount": "1",
+          "measure_unit_id": "9999",
+          "portion_description": "",
+          "modifier": "small (6\" to 6-7/8\" long)",
+          "gram_weight": "101",
+          "data_points": "",
+          "footnote": "",
+          "min_year_acquired": ""
+        },
+        {
+          "id": "93515",
+          "fdc_id": "173944",
+          "seq_num": "5",
+          "amount": "1",
+          "measure_unit_id": "9999",
+          "portion_description": "",
+          "modifier": "medium (7\" to 7-7/8\" long)",
+          "gram_weight": "118",
+          "data_points": "",
+          "footnote": "",
+          "min_year_acquired": ""
+        },
+        {
+          "id": "93516",
+          "fdc_id": "173944",
+          "seq_num": "6",
+          "amount": "1",
+          "measure_unit_id": "9999",
+          "portion_description": "",
+          "modifier": "large (8\" to 8-7/8\" long)",
+          "gram_weight": "136",
+          "data_points": "",
+          "footnote": "",
+          "min_year_acquired": ""
+        },
+        {
+          "id": "93517",
+          "fdc_id": "173944",
+          "seq_num": "7",
+          "amount": "1",
+          "measure_unit_id": "9999",
+          "portion_description": "",
+          "modifier": "extra large (9\" or longer)",
+          "gram_weight": "152",
+          "data_points": "",
+          "footnote": "",
+          "min_year_acquired": ""
+        },
+        {
+          "id": "93518",
+          "fdc_id": "173944",
+          "seq_num": "8",
+          "amount": "1",
+          "measure_unit_id": "9999",
+          "portion_description": "",
+          "modifier": "NLEA serving",
+          "gram_weight": "126",
+          "data_points": "",
+          "footnote": "",
+          "min_year_acquired": ""
+        }
+      ]
+    },
+    "174081": {
+      "id": 174081,
+      "description": "Tortillas, ready-to-bake or -fry, whole wheat",
+      "per_100g": {
+        "fat_g": 9.76,
+        "carbs_g": 45.89,
+        "kcal": 310.0,
+        "protein_g": 9.76
+      },
+      "portions": [
+        {
+          "id": "93749",
+          "fdc_id": "174081",
+          "seq_num": "1",
+          "amount": "1",
+          "measure_unit_id": "9999",
+          "portion_description": "",
+          "modifier": "tortilla 1 serving",
+          "gram_weight": "41",
+          "data_points": "1",
+          "footnote": "",
+          "min_year_acquired": ""
+        }
+      ]
+    },
+    "174266": {
+      "id": 174266,
+      "description": "Peanut butter, smooth style, with salt (Includes foods for USDA's Food Distribution Program)",
+      "per_100g": {
+        "protein_g": 22.21,
+        "fat_g": 51.36,
+        "carbs_g": 22.31,
+        "kcal": 598.0
+      },
+      "portions": [
+        {
+          "id": "94049",
+          "fdc_id": "174266",
+          "seq_num": "1",
+          "amount": "2",
+          "measure_unit_id": "9999",
+          "portion_description": "",
+          "modifier": "tbsp",
+          "gram_weight": "32",
+          "data_points": "7",
+          "footnote": "",
+          "min_year_acquired": ""
+        },
+        {
+          "id": "94050",
+          "fdc_id": "174266",
+          "seq_num": "2",
+          "amount": "1",
+          "measure_unit_id": "9999",
+          "portion_description": "",
+          "modifier": "cup",
+          "gram_weight": "258",
+          "data_points": "1",
+          "footnote": "",
+          "min_year_acquired": ""
+        }
+      ]
+    },
+    "174289": {
+      "id": 174289,
+      "description": "Hummus, commercial",
+      "per_100g": {
+        "protein_g": 7.78,
+        "fat_g": 17.82,
+        "carbs_g": 15.0,
+        "kcal": 237.0
+      },
+      "portions": [
+        {
+          "id": "94086",
+          "fdc_id": "174289",
+          "seq_num": "1",
+          "amount": "1",
+          "measure_unit_id": "9999",
+          "portion_description": "",
+          "modifier": "tbsp",
+          "gram_weight": "15",
+          "data_points": "",
+          "footnote": "",
+          "min_year_acquired": ""
+        },
+        {
+          "id": "94087",
+          "fdc_id": "174289",
+          "seq_num": "2",
+          "amount": "1",
+          "measure_unit_id": "9999",
+          "portion_description": "",
+          "modifier": "cup",
+          "gram_weight": "246",
+          "data_points": "",
+          "footnote": "",
+          "min_year_acquired": ""
+        }
+      ]
+    }
+  }
+}

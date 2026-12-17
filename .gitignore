@@ -1,0 +1,14 @@
+.DS_Store
+*.log
+.env
+.env.*
+!.env.example
+node_modules/
+.local/
+__pycache__/
+
+# Heavy generated media & review bundles (kept on disk / R2, excluded from Git history)
+*.zip
+*.mp4
+*.mov
+**/batches/**/review.html

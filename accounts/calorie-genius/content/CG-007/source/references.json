@@ -1,0 +1,15 @@
+{
+  "checked": "2026-12-06",
+  "sources": [
+    {
+      "name": "USDA FoodData Central: raw long-grain white rice",
+      "url": "https://fdc.nal.usda.gov/food-details/168877/nutrients",
+      "verified_facts": "365 kcal per 100g raw."
+    },
+    {
+      "name": "USDA FoodData Central: cooked long-grain white rice",
+      "url": "https://fdc.nal.usda.gov/food-details/168878/nutrients",
+      "verified_facts": "130 kcal per 100g cooked. Separate reference foods; not a controlled cooking/yield experiment. Do not equate 100g raw with 100g cooked or imply a universal yield."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "2": {
+    "name": "Chicken burrito bowl",
+    "unrounded": {
+      "kcal": 511.84003333333334,
+      "protein_g": 45.48852626666667,
+      "carbs_g": 68.16753333333334,
+      "fat_g": 5.667508600000001
+    },
+    "display": {
+      "kcal": 510,
+      "protein_g": 45,
+      "carbs_g": 68,
+      "fat_g": 6
+    }
+  },
+  "3": {
+    "name": "Tuna salad sandwich",
+    "unrounded": {
+      "kcal": 353.82,
+      "protein_g": 28.58848,
+      "carbs_g": 29.25606,
+      "fat_g": 13.1643
+    },
+    "display": {
+      "kcal": 350,
+      "protein_g": 29,
+      "carbs_g": 29,
+      "fat_g": 13
+    }
+  },
+  "4": {
+    "name": "Tomato and white bean stew with toast",
+    "unrounded": {
+      "kcal": 326.62525,
+      "protein_g": 21.229662500000003,
+      "carbs_g": 55.5186575,
+      "fat_g": 3.9762574999999996
+    },
+    "display": {
+      "kcal": 330,
+      "protein_g": 21,
+      "carbs_g": 56,
+      "fat_g": 4
+    }
+  }
+}

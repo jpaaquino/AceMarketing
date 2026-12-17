@@ -1,0 +1,37 @@
+{
+  "id": "CG-001",
+  "legacy_id": "CGC001",
+  "legacy_revision": 2,
+  "status": "review",
+  "imported_on": "2026-12-06",
+  "origin": "/Users/joaopauloaquino/Developer/AceDigitalLabs/calorie-genius-content",
+  "content_approval": null,
+  "scheduled_at": null,
+  "post_url": null,
+  "media": [
+    {
+      "file": "slide-01.png",
+      "sha256": "f52c9a374997153520048ca687386d742355e4e7bc6ba1a9c4760dd345ffd8b4"
+    },
+    {
+      "file": "slide-02.png",
+      "sha256": "abced606775791f80511e6c77691084022426c0ef96aa436be7dbb6d360ca280"
+    },
+    {
+      "file": "slide-03.png",
+      "sha256": "e393cf97c53e92d70b4eb156fc1c6f7336703bf73916831d442f5abd122f8ab9"
+    },
+    {
+      "file": "slide-04.png",
+      "sha256": "5b926a1d447aebaa42caa4d90ea51184030261802b4c44f491a50e19a5572d2a"
+    },
+    {
+      "file": "slide-05.png",
+      "sha256": "6d5417244dbe1e2a4b9e74e1e157108fbaca78654a5f743b068976bf664f1706"
+    },
+    {
+      "file": "slide-06.png",
+      "sha256": "d822b8eb82116e22cbba2e8b486706377ca4a9d202f09d0c3deacc8682016123"
+    }
+  ]
+}

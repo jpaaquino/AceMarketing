@@ -1,0 +1,155 @@
+{
+  "CG-006": {
+    "ingredients": [
+      {
+        "fdc_id": 171477,
+        "description": "Chicken, broilers or fryers, breast, meat only, cooked, roasted",
+        "grams": 85,
+        "contribution": {
+          "fat_g": 3.0345,
+          "carbs_g": 0.0,
+          "kcal": 140.25,
+          "protein_g": 26.366999999999997
+        }
+      },
+      {
+        "fdc_id": 174081,
+        "description": "Tortillas, ready-to-bake or -fry, whole wheat",
+        "grams": 45,
+        "contribution": {
+          "fat_g": 4.3919999999999995,
+          "carbs_g": 20.6505,
+          "kcal": 139.5,
+          "protein_g": 4.3919999999999995
+        }
+      },
+      {
+        "fdc_id": 174289,
+        "description": "Hummus, commercial",
+        "grams": 30,
+        "contribution": {
+          "protein_g": 2.334,
+          "fat_g": 5.346,
+          "carbs_g": 4.5,
+          "kcal": 71.1
+        }
+      },
+      {
+        "fdc_id": 170457,
+        "description": "Tomatoes, red, ripe, raw, year round average",
+        "grams": 50,
+        "contribution": {
+          "carbs_g": 1.945,
+          "kcal": 9.0,
+          "fat_g": 0.1,
+          "protein_g": 0.44
+        }
+      },
+      {
+        "fdc_id": 168462,
+        "description": "Spinach, raw",
+        "grams": 15,
+        "contribution": {
+          "protein_g": 0.429,
+          "fat_g": 0.0585,
+          "carbs_g": 0.5445,
+          "kcal": 3.45
+        }
+      },
+      {
+        "fdc_id": 171688,
+        "description": "Apples, raw, with skin (Includes foods for USDA's Food Distribution Program)",
+        "grams": 182,
+        "contribution": {
+          "carbs_g": 25.1342,
+          "kcal": 94.64,
+          "fat_g": 0.3094,
+          "protein_g": 0.4732
+        }
+      }
+    ],
+    "totals_unrounded": {
+      "kcal": 457.94,
+      "protein_g": 34.435199999999995,
+      "carbs_g": 52.7742,
+      "fat_g": 13.2404
+    },
+    "display": {
+      "kcal": 460,
+      "protein_g": 34,
+      "carbs_g": 53,
+      "fat_g": 13
+    }
+  },
+  "CG-008": {
+    "ingredients": [
+      {
+        "fdc_id": 173904,
+        "description": "Cereals, oats, regular and quick, not fortified, dry",
+        "grams": 40,
+        "contribution": {
+          "fat_g": 2.6079999999999997,
+          "carbs_g": 27.08,
+          "kcal": 151.6,
+          "protein_g": 5.26
+        }
+      },
+      {
+        "fdc_id": 170872,
+        "description": "Milk, lowfat, fluid, 1% milkfat, with added vitamin A and vitamin D",
+        "grams": 122,
+        "contribution": {
+          "protein_g": 4.1114,
+          "fat_g": 1.1834,
+          "carbs_g": 6.0878,
+          "kcal": 51.24
+        }
+      },
+      {
+        "fdc_id": 173944,
+        "description": "Bananas, raw",
+        "grams": 60,
+        "contribution": {
+          "carbs_g": 13.704,
+          "kcal": 53.4,
+          "protein_g": 0.654,
+          "fat_g": 0.198
+        }
+      },
+      {
+        "fdc_id": 174266,
+        "description": "Peanut butter, smooth style, with salt (Includes foods for USDA's Food Distribution Program)",
+        "grams": 16,
+        "contribution": {
+          "protein_g": 3.5536000000000003,
+          "fat_g": 8.2176,
+          "carbs_g": 3.5696,
+          "kcal": 95.68
+        }
+      },
+      {
+        "description": "Chobani plain nonfat Greek yogurt",
+        "grams": 170,
+        "contribution": {
+          "kcal": 90,
+          "protein_g": 16,
+          "carbs_g": 6,
+          "fat_g": 0
+        },
+        "source": "https://chobani.com/products/yogurt-greek-nonfat-plain-large-size-tub"
+      }
+    ],
+    "totals_unrounded": {
+      "kcal": 441.92,
+      "protein_g": 29.579,
+      "carbs_g": 56.4414,
+      "fat_g": 12.206999999999999
+    },
+    "display": {
+      "kcal": 440,
+      "protein_g": 30,
+      "carbs_g": 56,
+      "fat_g": 12
+    }
+  }
+}

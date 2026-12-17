@@ -1,0 +1,93 @@
+{
+  "version": "Artwork v0.5 / copy v0.6 / caption v0.5",
+  "slides": [
+    {
+      "number": 1,
+      "kind": "cover",
+      "eyebrow": "Estratégia de presença",
+      "title": "Seu negócio tem valor.",
+      "subtitle": "4 perguntas para revisar o Instagram do seu negócio.",
+      "alt": "Capa editorial em creme e ameixa. Seu negócio tem valor. Seu perfil deixa isso claro? Quatro perguntas para revisar o Instagram do seu negócio. Fotografia ilustrativa de bancada de padaria com massas e utensílios. Assinatura @acedigitallabs.",
+      "photo": "bakery-maranda-vandergriff.jpg",
+      "photo_credit": "Maranda Vandergriff / Unsplash",
+      "question": "Seu perfil deixa isso claro?",
+      "show_photo_credit": false
+    },
+    {
+      "number": 2,
+      "kind": "comparison",
+      "eyebrow": "Oferta",
+      "title": "Diga o que você vende.",
+      "support": "",
+      "vague": "Transformando sonhos em sabores.",
+      "clear": "Bolos artesanais sob encomenda.",
+      "tag": "Vamos usar uma confeitaria como exemplo.",
+      "alt": "Etapa 1, Oferta. Diga o que você vende. Fica a dúvida: Transformando sonhos em sabores. Mais claro: Bolos artesanais sob encomenda. Vamos usar uma confeitaria como exemplo. Assinatura @acedigitallabs."
+    },
+    {
+      "number": 3,
+      "kind": "comparison",
+      "eyebrow": "Público ou ocasião",
+      "title": "Mostre para quem faz sentido.",
+      "support": "",
+      "vague": "Para todos os momentos especiais.",
+      "clear": "Bolos para aniversários e pequenas comemorações.",
+      "tag": "",
+      "alt": "Etapa 2, Público ou ocasião. Mostre para quem faz sentido. Fica a dúvida: Para todos os momentos especiais. Mais claro: Bolos para aniversários e pequenas comemorações. Assinatura @acedigitallabs."
+    },
+    {
+      "number": 4,
+      "kind": "comparison",
+      "eyebrow": "Área de atendimento",
+      "title": "Delimite onde você atende.",
+      "support": "",
+      "vague": "Entregamos!",
+      "clear": "Entrega em Curitiba. Consulte os bairros.",
+      "tag": "",
+      "alt": "Etapa 3, Área de atendimento. Delimite onde você atende. Fica a dúvida: Entregamos! Mais claro: Entrega em Curitiba. Consulte os bairros. Assinatura @acedigitallabs."
+    },
+    {
+      "number": 5,
+      "kind": "comparison",
+      "eyebrow": "Próximo passo",
+      "title": "Deixe o próximo passo visível.",
+      "support": "",
+      "vague": "Faça já o seu pedido!",
+      "clear": "Peça o cardápio pelo WhatsApp no link do perfil.",
+      "tag": "",
+      "alt": "Etapa 4, Próximo passo. Deixe o próximo passo visível. Fica a dúvida: Faça já o seu pedido! Mais claro: Peça o cardápio pelo WhatsApp no link do perfil. Assinatura @acedigitallabs."
+    },
+    {
+      "number": 6,
+      "kind": "bio",
+      "eyebrow": "Da pergunta à prática",
+      "title": "As quatro respostas. Uma bio.",
+      "lines": [
+        "Bolos artesanais sob encomenda",
+        "Aniversários e pequenas comemorações",
+        "Curitiba · consulte os bairros",
+        "Cardápio pelo WhatsApp no link do perfil"
+      ],
+      "tag": "Adapte ao seu negócio.",
+      "alt": "As quatro respostas. Uma bio. Exemplo de bio: Bolos artesanais sob encomenda; Aniversários e pequenas comemorações; Curitiba, consulte os bairros; Cardápio pelo WhatsApp no link do perfil. Os números ao lado relacionam as linhas às quatro etapas e não fazem parte da bio. Fotografia ilustrativa de bolo com morangos. Adapte ao seu negócio. Assinatura @acedigitallabs.",
+      "photo": "cake-suhyeon-choi.jpg",
+      "photo_credit": "Suhyeon Choi / Unsplash",
+      "show_photo_credit": false
+    },
+    {
+      "number": 7,
+      "kind": "checklist",
+      "eyebrow": "Antes do próximo post",
+      "title": "Clareza também é posicionamento.",
+      "items": [
+        "O que eu vendo?",
+        "Para quem ou para qual ocasião?",
+        "Onde eu atendo?",
+        "O próximo passo do cliente está claro e funciona?"
+      ],
+      "cta": "Salve. Abra seu perfil. Revise.",
+      "alt": "Clareza também é posicionamento. Antes do próximo post, confira: O que eu vendo? Para quem ou para qual ocasião? Onde eu atendo? O próximo passo do cliente está claro e funciona? Convite: Salve. Abra seu perfil. Revise. Fundo ameixa e texto creme. Assinatura @acedigitallabs."
+    }
+  ],
+  "caption": "Seu negócio tem valor. O perfil precisa ajudar quem chega a perceber isso.\n\nUma boa apresentação combina personalidade com informação concreta: o que você oferece, para quem, onde atende e como dar o próximo passo.\n\nNo carrossel, uma confeitaria fictícia mostra como essas quatro respostas podem ganhar clareza. As frases de marca continuam tendo espaço — desde que a oferta também esteja explícita.\n\nUse a bio para apresentar o essencial. Aprofunde os detalhes nos destaques e nos posts fixados. Depois, percorra o caminho de contato como um cliente: o link abre o destino certo? É fácil encontrar o que foi prometido?\n\nClareza também é posicionamento. E faz parte de uma gestão estratégica do Instagram.\n\nSalve para revisar seu perfil. Se outra pessoa cuida dele com você, compartilhe o checklist."
+}

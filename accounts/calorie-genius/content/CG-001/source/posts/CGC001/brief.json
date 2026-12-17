@@ -1,0 +1,21 @@
+{
+  "id": "CGC001",
+  "status": "draft_for_user_review",
+  "revision": 2,
+  "revision_notes": "Clarified 12 crackers (28g) on slide 2; replaced single-cracker icons with explicit serving information on slide 3; identified 600 calories as the total for this example bag.",
+  "account": "@caloriegeniusapp",
+  "language": "en",
+  "topic": "Reading serving sizes on US Nutrition Facts labels",
+  "format": "6-slide photo carousel",
+  "dimensions": [1080, 1920],
+  "intent": "Teach a useful label-reading skill without selling the app",
+  "example": {"food": "fictional crackers", "serving_g": 28, "servings_per_bag": 4, "bag_g": 112, "calories_per_serving": 150, "whole_bag_calories": 600, "portion_g": 42, "portion_servings": 1.5, "portion_calories": 225},
+  "sources": [
+    {"url": "https://www.fda.gov/food/nutrition-facts-label/serving-size-nutrition-facts-label", "supports": "US labels generally show nutrition per serving; some also show per-package information. Packages can contain multiple servings. Serving size is not an eating recommendation."},
+    {"url": "https://www.fda.gov/food/nutrition-facts-label/calories-nutrition-facts-label", "supports": "Scale calories by the number of servings consumed."}
+  ],
+  "source_checked": "2026-11-18",
+  "artwork": "Original locally rendered typography and vector-style illustrations; no stock or generative image service.",
+  "paid_api_calls": 0,
+  "publishing": "User uploads manually after review; not scheduled or published."
+}

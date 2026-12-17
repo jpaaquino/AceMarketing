@@ -1,0 +1,605 @@
+{
+  "dimensions": [
+    1080,
+    1920
+  ],
+  "slides": 5,
+  "text_bounds_checked": true,
+  "visual_review": "contact sheet, all slides, 2026-12-06",
+  "native_tiktok_preview": false,
+  "approved": false,
+  "text_boxes": [
+    {
+      "slide": 1,
+      "text": "FOOD, EXPLAINED",
+      "bounds": [
+        160,
+        155.0,
+        385,
+        175.0
+      ]
+    },
+    {
+      "slide": 1,
+      "text": "What does",
+      "bounds": [
+        86,
+        265.0,
+        480,
+        324.0
+      ]
+    },
+    {
+      "slide": 1,
+      "text": "20% DV",
+      "bounds": [
+        86,
+        363.8,
+        384,
+        423.8
+      ]
+    },
+    {
+      "slide": 1,
+      "text": "actually mean?",
+      "bounds": [
+        86,
+        462.6,
+        640,
+        538.6
+      ]
+    },
+    {
+      "slide": 1,
+      "text": "20%",
+      "bounds": [
+        132,
+        775.0,
+        484,
+        900.0
+      ]
+    },
+    {
+      "slide": 1,
+      "text": "Daily",
+      "bounds": [
+        565,
+        835.0,
+        692,
+        886.0
+      ]
+    },
+    {
+      "slide": 1,
+      "text": "Value",
+      "bounds": [
+        564,
+        901.3,
+        705,
+        941.3
+      ]
+    },
+    {
+      "slide": 1,
+      "text": "A small label detail, explained.",
+      "bounds": [
+        86,
+        1265.0,
+        630,
+        1305.0
+      ]
+    },
+    {
+      "slide": 1,
+      "text": "US label guide \u2022 FDA source in caption",
+      "bounds": [
+        86,
+        1505.0,
+        530,
+        1530.0
+      ]
+    },
+    {
+      "slide": 1,
+      "text": "calorie genius",
+      "bounds": [
+        86,
+        1604.0,
+        254,
+        1629.0
+      ]
+    },
+    {
+      "slide": 1,
+      "text": "01 / 05",
+      "bounds": [
+        820,
+        1604.0,
+        901,
+        1623.0
+      ]
+    },
+    {
+      "slide": 2,
+      "text": "FOOD, EXPLAINED",
+      "bounds": [
+        160,
+        155.0,
+        385,
+        175.0
+      ]
+    },
+    {
+      "slide": 2,
+      "text": "It\u2019s a reference",
+      "bounds": [
+        86,
+        265.0,
+        631,
+        325.0
+      ]
+    },
+    {
+      "slide": 2,
+      "text": "percentage.",
+      "bounds": [
+        86,
+        363.8,
+        530,
+        429.8
+      ]
+    },
+    {
+      "slide": 2,
+      "text": "%DV compares the amount of a nutrient",
+      "bounds": [
+        86,
+        620.0,
+        725,
+        656.0
+      ]
+    },
+    {
+      "slide": 2,
+      "text": "in one serving with its daily reference value.",
+      "bounds": [
+        86,
+        665.5,
+        782,
+        700.5
+      ]
+    },
+    {
+      "slide": 2,
+      "text": "20% DV",
+      "bounds": [
+        126,
+        930.0,
+        424,
+        990.0
+      ]
+    },
+    {
+      "slide": 2,
+      "text": "20 out of 100 parts of that reference.",
+      "bounds": [
+        86,
+        1280.0,
+        657,
+        1314.0
+      ]
+    },
+    {
+      "slide": 2,
+      "text": "US label guide \u2022 FDA source in caption",
+      "bounds": [
+        86,
+        1505.0,
+        530,
+        1530.0
+      ]
+    },
+    {
+      "slide": 2,
+      "text": "calorie genius",
+      "bounds": [
+        86,
+        1604.0,
+        254,
+        1629.0
+      ]
+    },
+    {
+      "slide": 2,
+      "text": "02 / 05",
+      "bounds": [
+        820,
+        1604.0,
+        901,
+        1623.0
+      ]
+    },
+    {
+      "slide": 3,
+      "text": "FOOD, EXPLAINED",
+      "bounds": [
+        160,
+        155.0,
+        385,
+        175.0
+      ]
+    },
+    {
+      "slide": 3,
+      "text": "A useful",
+      "bounds": [
+        84,
+        265.0,
+        386,
+        325.0
+      ]
+    },
+    {
+      "slide": 3,
+      "text": "reading guide.",
+      "bounds": [
+        86,
+        363.8,
+        631,
+        439.8
+      ]
+    },
+    {
+      "slide": 3,
+      "text": "For an individual nutrient per serving:",
+      "bounds": [
+        86,
+        560.0,
+        687,
+        596.0
+      ]
+    },
+    {
+      "slide": 3,
+      "text": "5% or less",
+      "bounds": [
+        126,
+        752.0,
+        446,
+        805.0
+      ]
+    },
+    {
+      "slide": 3,
+      "text": "LOW per serving",
+      "bounds": [
+        126,
+        858.0,
+        413,
+        892.0
+      ]
+    },
+    {
+      "slide": 3,
+      "text": "20% or more",
+      "bounds": [
+        126,
+        1047.0,
+        534,
+        1099.0
+      ]
+    },
+    {
+      "slide": 3,
+      "text": "HIGH per serving",
+      "bounds": [
+        126,
+        1153.0,
+        421,
+        1187.0
+      ]
+    },
+    {
+      "slide": 3,
+      "text": "General FDA guide \u2022 not a food rating",
+      "bounds": [
+        86,
+        1390.0,
+        613,
+        1420.0
+      ]
+    },
+    {
+      "slide": 3,
+      "text": "US label guide \u2022 FDA source in caption",
+      "bounds": [
+        86,
+        1505.0,
+        530,
+        1530.0
+      ]
+    },
+    {
+      "slide": 3,
+      "text": "calorie genius",
+      "bounds": [
+        86,
+        1604.0,
+        254,
+        1629.0
+      ]
+    },
+    {
+      "slide": 3,
+      "text": "03 / 05",
+      "bounds": [
+        820,
+        1604.0,
+        901,
+        1623.0
+      ]
+    },
+    {
+      "slide": 4,
+      "text": "FOOD, EXPLAINED",
+      "bounds": [
+        160,
+        155.0,
+        385,
+        175.0
+      ]
+    },
+    {
+      "slide": 4,
+      "text": "Read the nutrient,",
+      "bounds": [
+        86,
+        265.0,
+        750,
+        333.0
+      ]
+    },
+    {
+      "slide": 4,
+      "text": "not just the number.",
+      "bounds": [
+        86,
+        363.8,
+        832,
+        439.8
+      ]
+    },
+    {
+      "slide": 4,
+      "text": "FIBER",
+      "bounds": [
+        126,
+        740.0,
+        249,
+        770.0
+      ]
+    },
+    {
+      "slide": 4,
+      "text": "20% DV",
+      "bounds": [
+        565,
+        740.0,
+        783,
+        783.0
+      ]
+    },
+    {
+      "slide": 4,
+      "text": "SODIUM",
+      "bounds": [
+        126,
+        970.0,
+        308,
+        1000.0
+      ]
+    },
+    {
+      "slide": 4,
+      "text": "20% DV",
+      "bounds": [
+        565,
+        970.0,
+        783,
+        1013.0
+      ]
+    },
+    {
+      "slide": 4,
+      "text": "20% DV for fiber and 20% DV for sodium",
+      "bounds": [
+        86,
+        1210.0,
+        696,
+        1236.0
+      ]
+    },
+    {
+      "slide": 4,
+      "text": "refer to different nutrients and references.",
+      "bounds": [
+        86,
+        1252.9,
+        715,
+        1277.9
+      ]
+    },
+    {
+      "slide": 4,
+      "text": "Illustrative percentages \u2022 not a real product",
+      "bounds": [
+        86,
+        1405.0,
+        605,
+        1432.0
+      ]
+    },
+    {
+      "slide": 4,
+      "text": "US label guide \u2022 FDA source in caption",
+      "bounds": [
+        86,
+        1505.0,
+        530,
+        1530.0
+      ]
+    },
+    {
+      "slide": 4,
+      "text": "calorie genius",
+      "bounds": [
+        86,
+        1604.0,
+        254,
+        1629.0
+      ]
+    },
+    {
+      "slide": 4,
+      "text": "04 / 05",
+      "bounds": [
+        820,
+        1604.0,
+        901,
+        1623.0
+      ]
+    },
+    {
+      "slide": 5,
+      "text": "FOOD, EXPLAINED",
+      "bounds": [
+        160,
+        155.0,
+        385,
+        175.0
+      ]
+    },
+    {
+      "slide": 5,
+      "text": "Check the serving.",
+      "bounds": [
+        86,
+        265.0,
+        769,
+        341.0
+      ]
+    },
+    {
+      "slide": 5,
+      "text": "Then the %DV.",
+      "bounds": [
+        86,
+        363.8,
+        630,
+        424.8
+      ]
+    },
+    {
+      "slide": 5,
+      "text": "01   READ THE SERVING",
+      "bounds": [
+        128,
+        755.0,
+        530,
+        779.0
+      ]
+    },
+    {
+      "slide": 5,
+      "text": "02   CHECK THE LABEL",
+      "bounds": [
+        128,
+        890.0,
+        508,
+        914.0
+      ]
+    },
+    {
+      "slide": 5,
+      "text": "It helps you read the label.",
+      "bounds": [
+        86,
+        1190.0,
+        501,
+        1224.0
+      ]
+    },
+    {
+      "slide": 5,
+      "text": "It isn\u2019t a personalized nutrition target.",
+      "bounds": [
+        86,
+        1234.2,
+        667,
+        1268.2
+      ]
+    },
+    {
+      "slide": 5,
+      "text": "Save this little guide.",
+      "bounds": [
+        86,
+        1278.4,
+        409,
+        1312.4
+      ]
+    },
+    {
+      "slide": 5,
+      "text": "US label guide \u2022 FDA source in caption",
+      "bounds": [
+        86,
+        1505.0,
+        530,
+        1530.0
+      ]
+    },
+    {
+      "slide": 5,
+      "text": "calorie genius",
+      "bounds": [
+        86,
+        1604.0,
+        254,
+        1629.0
+      ]
+    },
+    {
+      "slide": 5,
+      "text": "05 / 05",
+      "bounds": [
+        820,
+        1604.0,
+        901,
+        1623.0
+      ]
+    }
+  ],
+  "media": [
+    {
+      "file": "slide-01.png",
+      "sha256": "5c964386091911d0d20f31b016d7be02cc6c9e5588c85c7a04cc7825177f35ea"
+    },
+    {
+      "file": "slide-02.png",
+      "sha256": "57f70e683ecba99e5c62e71a389dc475e4c05362ff00a1877bb9d553de884825"
+    },
+    {
+      "file": "slide-03.png",
+      "sha256": "a69c2668d84874e3e2ef6bc8e7147d7d2a771017d2d7f1fd1b3ea7e44a886217"
+    },
+    {
+      "file": "slide-04.png",
+      "sha256": "943fff698138c07899b75697a57853c0bb5a612ae6bbe42126442db526b19782"
+    },
+    {
+      "file": "slide-05.png",
+      "sha256": "272d0c8dca6120854dd0e3043cd57a718ab5d3c2b9b0a9fdbcb2c64f468a6a95"
+    }
+  ]
+}

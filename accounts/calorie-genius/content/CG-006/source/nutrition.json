@@ -1,0 +1,82 @@
+{
+  "ingredients": [
+    {
+      "fdc_id": 171477,
+      "description": "Chicken, broilers or fryers, breast, meat only, cooked, roasted",
+      "grams": 85,
+      "contribution": {
+        "fat_g": 3.0345,
+        "carbs_g": 0.0,
+        "kcal": 140.25,
+        "protein_g": 26.366999999999997
+      }
+    },
+    {
+      "fdc_id": 174081,
+      "description": "Tortillas, ready-to-bake or -fry, whole wheat",
+      "grams": 45,
+      "contribution": {
+        "fat_g": 4.3919999999999995,
+        "carbs_g": 20.6505,
+        "kcal": 139.5,
+        "protein_g": 4.3919999999999995
+      }
+    },
+    {
+      "fdc_id": 174289,
+      "description": "Hummus, commercial",
+      "grams": 30,
+      "contribution": {
+        "protein_g": 2.334,
+        "fat_g": 5.346,
+        "carbs_g": 4.5,
+        "kcal": 71.1
+      }
+    },
+    {
+      "fdc_id": 170457,
+      "description": "Tomatoes, red, ripe, raw, year round average",
+      "grams": 50,
+      "contribution": {
+        "carbs_g": 1.945,
+        "kcal": 9.0,
+        "fat_g": 0.1,
+        "protein_g": 0.44
+      }
+    },
+    {
+      "fdc_id": 168462,
+      "description": "Spinach, raw",
+      "grams": 15,
+      "contribution": {
+        "protein_g": 0.429,
+        "fat_g": 0.0585,
+        "carbs_g": 0.5445,
+        "kcal": 3.45
+      }
+    },
+    {
+      "fdc_id": 171688,
+      "description": "Apples, raw, with skin (Includes foods for USDA's Food Distribution Program)",
+      "grams": 182,
+      "contribution": {
+        "carbs_g": 25.1342,
+        "kcal": 94.64,
+        "fat_g": 0.3094,
+        "protein_g": 0.4732
+      }
+    }
+  ],
+  "totals_unrounded": {
+    "kcal": 457.94,
+    "protein_g": 34.435199999999995,
+    "carbs_g": 52.7742,
+    "fat_g": 13.2404
+  },
+  "display": {
+    "kcal": 460,
+    "protein_g": 34,
+    "carbs_g": 53,
+    "fat_g": 13
+  }
+}

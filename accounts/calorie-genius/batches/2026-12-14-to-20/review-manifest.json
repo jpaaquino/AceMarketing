@@ -1,0 +1,483 @@
+[
+  {
+    "id": "CG-012",
+    "day": 14,
+    "time": "Noon",
+    "title": "A can of chickpeas makes two sandwiches.",
+    "caption": "Got a can of chickpeas and some bread? Lunch for two.",
+    "format": "Carousel",
+    "scheduled": true,
+    "ai": false,
+    "files": [
+      {
+        "file": "CG-012/exports/slide-01.jpg",
+        "bytes": 404138,
+        "sha256": "082cc6036c9840f6f9018ccbed142b5c23e7703cced85de797d7df9f504e0af8"
+      },
+      {
+        "file": "CG-012/exports/slide-02.jpg",
+        "bytes": 241217,
+        "sha256": "71734b51c3215e4902dceae564951c82edb11a70576f2488988598b4a8480392"
+      }
+    ]
+  },
+  {
+    "id": "CG-018",
+    "day": 14,
+    "time": "4 p.m.",
+    "title": "How much dry rice is in this cooked bowl?",
+    "caption": "Same rice, different weights. Download Calorie Genius free on the App Store.",
+    "format": "Video",
+    "scheduled": true,
+    "ai": true,
+    "music": {
+      "title": "Winter Wind",
+      "artist": "Diego Nava",
+      "start": 10.22
+    },
+    "duration": 16,
+    "files": [
+      {
+        "file": "CG-018/exports/cooked-rice.mp4",
+        "bytes": 1302912,
+        "sha256": "bc1861b40d5ba2e20c127851e6cc3727295154ae8d60bc183dfed20da7ce0072"
+      }
+    ]
+  },
+  {
+    "id": "CG-019",
+    "day": 14,
+    "time": "8 p.m.",
+    "title": "Pack salad so the greens stay crisp",
+    "caption": "Dressing first. Lettuce last.",
+    "format": "Slideshow",
+    "scheduled": true,
+    "ai": true,
+    "music": {
+      "title": "Walking in the Park",
+      "artist": "Diego Nava",
+      "start": 10.26
+    },
+    "duration": 11,
+    "files": [
+      {
+        "file": "CG-019/exports/slideshow.mp4",
+        "bytes": 1111767,
+        "sha256": "440f970c79f9d613140a1a0ea2075928127164f15a147195389a78ebc8ac987a"
+      }
+    ]
+  },
+  {
+    "id": "CG-013",
+    "day": 15,
+    "time": "Noon",
+    "title": "How much peanut butter made it onto the toast?",
+    "caption": "The tare button earns its keep at breakfast.",
+    "format": "Carousel",
+    "scheduled": true,
+    "ai": false,
+    "files": [
+      {
+        "file": "CG-013/exports/slide-01.jpg",
+        "bytes": 318626,
+        "sha256": "2a9b3c4507ca49f05eb992193e8b39a36d7b5e7781e31eb262f5a8e5bf74390a"
+      },
+      {
+        "file": "CG-013/exports/slide-02.jpg",
+        "bytes": 217976,
+        "sha256": "1f729fef2f809930b09cc389c3cced758da6e2fa61009ae7ef537b5869464485"
+      }
+    ]
+  },
+  {
+    "id": "CG-020",
+    "day": 15,
+    "time": "4 p.m.",
+    "title": "Turn frozen dumplings into dinner",
+    "caption": "The freezer did most of the work on this one.",
+    "format": "Slideshow",
+    "scheduled": true,
+    "ai": true,
+    "music": {
+      "title": "Rebecca",
+      "artist": "Michael Ramir C.",
+      "start": 10.42
+    },
+    "duration": 13,
+    "files": [
+      {
+        "file": "CG-020/exports/slideshow.mp4",
+        "bytes": 1306934,
+        "sha256": "b69781d717aca8ac746ccd57a2f10a3ffbf12ea1adc28bf09cddc4279cac5106"
+      }
+    ]
+  },
+  {
+    "id": "CG-021",
+    "day": 15,
+    "time": "8 p.m.",
+    "title": "Can a photo see the rice under the chicken?",
+    "caption": "Know how much rice you served? Use that weight.",
+    "format": "Video",
+    "scheduled": true,
+    "ai": true,
+    "music": {
+      "title": "Winter Wind",
+      "artist": "Diego Nava",
+      "start": 24.0
+    },
+    "duration": 13,
+    "files": [
+      {
+        "file": "CG-021/exports/video.mp4",
+        "bytes": 771440,
+        "sha256": "70b3ac30a92d8e4c72f59fbf68e23882e20e66a1854fd9586d5cb8742e0182cf"
+      }
+    ]
+  },
+  {
+    "id": "CG-014",
+    "day": 16,
+    "time": "Noon",
+    "title": "Corn tortillas cracking at the fold?",
+    "caption": "Warm tortillas make taco night a little less messy.",
+    "format": "Carousel",
+    "scheduled": true,
+    "ai": false,
+    "files": [
+      {
+        "file": "CG-014/exports/slide-01.jpg",
+        "bytes": 285773,
+        "sha256": "22f7af49a73746c4381ea3b2a2f260b16ed0f3a6bb91a2b2b42fd8f70c213c0d"
+      },
+      {
+        "file": "CG-014/exports/slide-02.jpg",
+        "bytes": 224010,
+        "sha256": "4e6e4db80100121d94d595a40fb472a6623cdb684c9a48e1beeeb4e190ebd1f0"
+      }
+    ]
+  },
+  {
+    "id": "CG-022",
+    "day": 16,
+    "time": "4 p.m.",
+    "title": "How much dressing left the cup?",
+    "caption": "No guessing how full that little cup was.",
+    "format": "Video",
+    "scheduled": true,
+    "ai": true,
+    "music": {
+      "title": "Rebecca",
+      "artist": "Michael Ramir C.",
+      "start": 57.38
+    },
+    "duration": 14,
+    "files": [
+      {
+        "file": "CG-022/exports/video.mp4",
+        "bytes": 1292829,
+        "sha256": "25f9cd4ee87fadfcf4c1c7c8c422957b01d118c571aaefaec3ef46124f12071c"
+      }
+    ]
+  },
+  {
+    "id": "CG-023",
+    "day": 16,
+    "time": "8 p.m.",
+    "title": "Make a Buffalo chicken baked potato",
+    "caption": "A very good use for the last handful of chicken.",
+    "format": "Slideshow",
+    "scheduled": true,
+    "ai": true,
+    "music": {
+      "title": "Walking in the Park",
+      "artist": "Diego Nava",
+      "start": 24.38
+    },
+    "duration": 13,
+    "files": [
+      {
+        "file": "CG-023/exports/slideshow.mp4",
+        "bytes": 1291167,
+        "sha256": "fead83d79073a6a7ccf4ef92b3cabebfd14f0026558cfb6ea10f895eb21be5c1"
+      }
+    ]
+  },
+  {
+    "id": "CG-015",
+    "day": 17,
+    "time": "Noon",
+    "title": "Popcorn says 15 calories. For how much?",
+    "caption": "“Per cup popped” is the part to look for on movie night.",
+    "format": "Carousel",
+    "scheduled": true,
+    "ai": false,
+    "files": [
+      {
+        "file": "CG-015/exports/slide-01.jpg",
+        "bytes": 300041,
+        "sha256": "65486340475a331f0e9d1b06bc7b6898760ae17d005cb311414f44a91e0f0d09"
+      },
+      {
+        "file": "CG-015/exports/slide-02.jpg",
+        "bytes": 245687,
+        "sha256": "e132abeb3676af29aed8d5630f5e5e15bea2d3303be7db80575660bb3a7ba7ea"
+      }
+    ]
+  },
+  {
+    "id": "CG-024",
+    "day": 17,
+    "time": "4 p.m.",
+    "title": "How much milk is in a 16-ounce iced latte?",
+    "caption": "Making your own iced latte? Try Calorie Genius on the App Store.",
+    "format": "Slideshow",
+    "scheduled": true,
+    "ai": true,
+    "music": {
+      "title": "Rebecca",
+      "artist": "Michael Ramir C.",
+      "start": 24.24
+    },
+    "duration": 12,
+    "files": [
+      {
+        "file": "CG-024/exports/slideshow.mp4",
+        "bytes": 993472,
+        "sha256": "4649df6a7aef71fbf6527f4b433d085104530457fa2ff8f6f79beeaa1131030f"
+      }
+    ]
+  },
+  {
+    "id": "CG-025",
+    "day": 17,
+    "time": "8 p.m.",
+    "title": "Why a cup of flour can make cookies dry",
+    "caption": "One for the cookie-baking group chat.",
+    "format": "Video",
+    "scheduled": true,
+    "ai": true,
+    "music": {
+      "title": "Walking in the Park",
+      "artist": "Diego Nava",
+      "start": 33.44
+    },
+    "duration": 14,
+    "files": [
+      {
+        "file": "CG-025/exports/video.mp4",
+        "bytes": 1524908,
+        "sha256": "528cc68fc249a586be7b89e44f140f0582f2cbdb7ac9cfcbfeae59d83c54c3d3"
+      }
+    ]
+  },
+  {
+    "id": "CG-016",
+    "day": 18,
+    "time": "Noon",
+    "title": "Two slices. What fraction of the pizza is that?",
+    "caption": "How many slices did the whole pizza start with?",
+    "format": "Carousel",
+    "scheduled": true,
+    "ai": false,
+    "files": [
+      {
+        "file": "CG-016/exports/slide-01.jpg",
+        "bytes": 469114,
+        "sha256": "5039ad245b9f008c561de39af5fcc6d370dfbe34c681c6a1b73fc62eb048f532"
+      },
+      {
+        "file": "CG-016/exports/slide-02.jpg",
+        "bytes": 223354,
+        "sha256": "90198309b4899f973cfb80b07c31fc371841da805a7fb7cd77428d17d25a15d3"
+      }
+    ]
+  },
+  {
+    "id": "CG-026",
+    "day": 18,
+    "time": "4 p.m.",
+    "title": "What to do with the rest of the tomato paste",
+    "caption": "Future chili night just got a little easier.",
+    "format": "Video",
+    "scheduled": true,
+    "ai": true,
+    "music": {
+      "title": "Rebecca",
+      "artist": "Michael Ramir C.",
+      "start": 33.4
+    },
+    "duration": 14,
+    "files": [
+      {
+        "file": "CG-026/exports/video.mp4",
+        "bytes": 1580553,
+        "sha256": "ff309d25ae804427963c985dbb569c09847dd9a5da1281f05accdc83e6cb9b72"
+      }
+    ]
+  },
+  {
+    "id": "CG-027",
+    "day": 18,
+    "time": "8 p.m.",
+    "title": "Did you count the butter twice in boxed mac?",
+    "caption": "That little “as prepared” can do a lot of work.",
+    "format": "Slideshow",
+    "scheduled": true,
+    "ai": true,
+    "music": {
+      "title": "Winter Wind",
+      "artist": "Diego Nava",
+      "start": 45.4
+    },
+    "duration": 13,
+    "files": [
+      {
+        "file": "CG-027/exports/slideshow.mp4",
+        "bytes": 1344006,
+        "sha256": "db4b909b8b878ff3a30e57a0e0b73ccc2729f0c36738ff138353052e8fb906e1"
+      }
+    ]
+  },
+  {
+    "id": "CG-017",
+    "day": 19,
+    "time": "Noon",
+    "title": "Sunday soup for Friday lunch? Freeze that bowl.",
+    "caption": "Future Friday lunch, taken care of.",
+    "format": "Carousel",
+    "scheduled": true,
+    "ai": false,
+    "files": [
+      {
+        "file": "CG-017/exports/slide-01.jpg",
+        "bytes": 353062,
+        "sha256": "57ae6c42bf989b662717092b5c73195cc1722ff4083b7f427a103576c7b6abb9"
+      },
+      {
+        "file": "CG-017/exports/slide-02.jpg",
+        "bytes": 242496,
+        "sha256": "9905ca070be68c17259bb714ab9d28d9c62ee45251878678a5ba64df17dc7739"
+      }
+    ]
+  },
+  {
+    "id": "CG-028",
+    "day": 19,
+    "time": "4 p.m.",
+    "title": "Why a 5-ounce tuna can says 113 grams drained",
+    "caption": "This is where “drained” comes in handy.",
+    "format": "Slideshow",
+    "scheduled": true,
+    "ai": true,
+    "music": {
+      "title": "Walking in the Park",
+      "artist": "Diego Nava",
+      "start": 3.2
+    },
+    "duration": 12,
+    "files": [
+      {
+        "file": "CG-028/exports/slideshow.mp4",
+        "bytes": 1265605,
+        "sha256": "8ab911b6283c387fea148eb29653753d7570db35562372f3411ed2b32b6e1b6a"
+      }
+    ]
+  },
+  {
+    "id": "CG-029",
+    "day": 19,
+    "time": "8 p.m.",
+    "title": "Split a bowl? Log your half.",
+    "caption": "Only ate half? Try logging your share with Calorie Genius on the App Store.",
+    "format": "Video",
+    "scheduled": true,
+    "ai": false,
+    "music": {
+      "title": "Winter Wind",
+      "artist": "Diego Nava",
+      "start": 57.44
+    },
+    "duration": 12,
+    "files": [
+      {
+        "file": "CG-029/exports/video.mp4",
+        "bytes": 464739,
+        "sha256": "3de8c884fb7f0e6f3ad130b1bcdf2b75b0c340bb8cdae6e62720c310486e2856"
+      }
+    ]
+  },
+  {
+    "id": "CG-030",
+    "day": 20,
+    "time": "Noon",
+    "title": "Pack a lunch when there’s no fridge",
+    "caption": "Put tomorrow’s water bottle in the freezer tonight.",
+    "format": "Video",
+    "scheduled": true,
+    "ai": true,
+    "music": {
+      "title": "Rebecca",
+      "artist": "Michael Ramir C.",
+      "start": 45.38
+    },
+    "duration": 14,
+    "files": [
+      {
+        "file": "CG-030/exports/video.mp4",
+        "bytes": 1680322,
+        "sha256": "80f60408a019bd9d09c51f1d6ef0d689193b65b2012efb996d80e3d0fd3da9c0"
+      }
+    ]
+  },
+  {
+    "id": "CG-031",
+    "day": 20,
+    "time": "4 p.m.",
+    "title": "A five-item grocery list for a chicken burrito bowl",
+    "caption": "Here’s the shopping list for burrito bowl night.",
+    "format": "Carousel",
+    "scheduled": true,
+    "ai": true,
+    "files": [
+      {
+        "file": "CG-031/exports/slide-01.png",
+        "bytes": 1141005,
+        "sha256": "e3585c4d7bf3f2b6ad46156e0da0c9a85853483f3106258f1a0e70d1db8d86d7"
+      },
+      {
+        "file": "CG-031/exports/slide-02.png",
+        "bytes": 60498,
+        "sha256": "7625f851b5e92fbb6c8bdec93f173691b1603ad6da3b84447323b02237a07dfa"
+      },
+      {
+        "file": "CG-031/exports/slide-03.png",
+        "bytes": 869820,
+        "sha256": "45bb4f24a2cc65128157ca6f984f92a40a5029440c57e20ba6593efc7f9a24fd"
+      }
+    ]
+  },
+  {
+    "id": "CG-032",
+    "day": 20,
+    "time": "8 p.m.",
+    "title": "Rescue overnight oats that turned out too thick",
+    "caption": "The ratio I’d save for Sunday night.",
+    "format": "Slideshow",
+    "scheduled": true,
+    "ai": true,
+    "music": {
+      "title": "Walking in the Park",
+      "artist": "Diego Nava",
+      "start": 45.2
+    },
+    "duration": 12,
+    "files": [
+      {
+        "file": "CG-032/exports/slideshow.mp4",
+        "bytes": 1073926,
+        "sha256": "a821104015b8296c6cc077d20b5d8c18ec3bb085bc250fa0fe6eef708dde95cc"
+      }
+    ]
+  }
+]

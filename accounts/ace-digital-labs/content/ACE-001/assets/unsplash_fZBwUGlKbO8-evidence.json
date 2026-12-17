@@ -1,0 +1,44 @@
+{
+  "details": {
+    "id": "unsplash_fZBwUGlKbO8",
+    "title": "smiling woman standing near table",
+    "description": null,
+    "url": "https://images.unsplash.com/photo-1549057188-efd70413345e?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTM2NjgyfDB8MXxhbGx8fHx8fHx8fHwxNzk0OTE3ODI2fA&ixlib=rb-4.1.0&q=85",
+    "thumbnail": "https://images.unsplash.com/photo-1549057188-efd70413345e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NjgyfDB8MXxhbGx8fHx8fHx8fHwxNzk0OTE3ODI2fA&ixlib=rb-4.1.0&q=80&w=1080",
+    "width": 6016,
+    "height": 4000,
+    "photographer": "Maranda Vandergriff",
+    "photographer_url": "https://unsplash.com/@mkvandergriff?utm_source=ace_digital_labs_content&utm_medium=referral",
+    "source": "Unsplash",
+    "license": "Free to use under Unsplash License",
+    "attribution_url": "https://unsplash.com/photos/smiling-woman-standing-near-table-fZBwUGlKbO8?utm_source=ace_digital_labs_content&utm_medium=referral",
+    "download_location": "https://api.unsplash.com/photos/fZBwUGlKbO8/download?ixid=M3wxMTM2NjgyfDB8MXxhbGx8fHx8fHx8fHwxNzk0OTE3ODI2fA",
+    "tags": [
+      "grey",
+      "bakery"
+    ]
+  },
+  "download": {
+    "success": true,
+    "message": "Image downloaded successfully to /Users/joaopauloaquino/Developer/AceDigitalLabs/AceMarketing/accounts/ace-digital-labs/content/ACE-001/assets/bakery-maranda-vandergriff.jpg",
+    "path": "/Users/joaopauloaquino/Developer/AceDigitalLabs/AceMarketing/accounts/ace-digital-labs/content/ACE-001/assets/bakery-maranda-vandergriff.jpg",
+    "size": 2764845,
+    "content_type": "image/jpeg"
+  },
+  "query": {
+    "id": "unsplash_fZBwUGlKbO8",
+    "title": "Untitled",
+    "description": "smiling woman standing near table",
+    "url": "https://images.unsplash.com/photo-1549057188-efd70413345e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NjgyfDB8MXxzZWFyY2h8NHx8c21hbGwlMjBidXNpbmVzcyUyMG93bmVyJTIwYmFrZXJ5JTIwd29ya2luZ3xlbnwwfHx8fDE3OTQ5MTc3ODZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "thumbnail": "https://images.unsplash.com/photo-1549057188-efd70413345e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NjgyfDB8MXxzZWFyY2h8NHx8c21hbGwlMjBidXNpbmVzcyUyMG93bmVyJTIwYmFrZXJ5JTIwd29ya2luZ3xlbnwwfHx8fDE3OTQ5MTc3ODZ8MA&ixlib=rb-4.1.0&q=80&w=400",
+    "width": 6016,
+    "height": 4000,
+    "photographer": "Maranda Vandergriff",
+    "photographer_url": "https://unsplash.com/@mkvandergriff?utm_source=ace_digital_labs_content&utm_medium=referral",
+    "source": "Unsplash",
+    "license": "Free to use under Unsplash License",
+    "attribution_url": "https://unsplash.com/photos/smiling-woman-standing-near-table-fZBwUGlKbO8?utm_source=ace_digital_labs_content&utm_medium=referral",
+    "download_location": "https://api.unsplash.com/photos/fZBwUGlKbO8/download?ixid=M3wxMTM2NjgyfDB8MXxzZWFyY2h8NHx8c21hbGwlMjBidXNpbmVzcyUyMG93bmVyJTIwYmFrZXJ5JTIwd29ya2luZ3xlbnwwfHx8fDE3OTQ5MTc3ODZ8MA",
+    "tags": []
+  }
+}

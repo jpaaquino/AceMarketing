@@ -1,0 +1,58 @@
+{
+  "id": 455677189,
+  "publicationDate": {
+    "dateTime": "2026-12-07T15:00:00",
+    "timezone": "Europe/Madrid"
+  },
+  "creationDate": {
+    "dateTime": "2026-12-05T19:41:00",
+    "timezone": "Europe/Madrid"
+  },
+  "text": "Você sabe o cuidado que coloca no seu trabalho. Quem chega ao seu perfil ainda está conhecendo essa história. 🤍\n\nUsamos uma confeitaria fictícia para mostrar alguns ajustes que ajudam nessa apresentação.\n\nSalve este checklist e use para revisar a bio do seu negócio.",
+  "firstCommentText": "",
+  "providers": [
+    {
+      "network": "instagram",
+      "status": "PENDING",
+      "detailedStatus": "Pending"
+    }
+  ],
+  "media": [
+    "https://static.metricool.com/common/202612/8605074-mtr_3778529542556110445.png",
+    "https://static.metricool.com/common/202612/8605074-mtr_1986116160266107536.png",
+    "https://static.metricool.com/common/202612/8605074-mtr_12860118216557744895.png",
+    "https://static.metricool.com/common/202612/8605074-mtr_11567721618797620084.png",
+    "https://static.metricool.com/common/202612/8605074-mtr_14073670986654392786.png",
+    "https://static.metricool.com/common/202612/8605074-mtr_14541452585003424597.png",
+    "https://static.metricool.com/common/202612/8605074-mtr_13880176705485500235.png"
+  ],
+  "autoPublish": true,
+  "saveExternalMediaFiles": false,
+  "mediaAltText": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "shortener": false,
+  "draft": false,
+  "imageVariants": false,
+  "twitterData": {
+    "type": "POST"
+  },
+  "instagramData": {
+    "autoPublish": true,
+    "type": "POST",
+    "showReelOnFeed": true,
+    "isAiGenerated": false,
+    "isPaidPartnership": false
+  },
+  "hasNotReadNotes": false,
+  "uuid": "-4055576458208984160",
+  "creatorUserMail": "joaopaulo@acedigitallabs.com",
+  "creatorUserId": 6807881,
+  "brandTags": []
+}

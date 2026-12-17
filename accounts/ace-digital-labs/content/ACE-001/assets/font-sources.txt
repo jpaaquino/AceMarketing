@@ -1,0 +1,4 @@
+playfair-display: https://acedigitallabs.com/_next/static/media/playfair-display-latin-400-normal.CFtfchNt.woff2
+License: https://raw.githubusercontent.com/google/fonts/main/ofl/playfairdisplay/OFL.txt
+poppins: https://acedigitallabs.com/_next/static/media/poppins-latin-400-normal.cpxAROuN.woff2
+License: https://raw.githubusercontent.com/google/fonts/main/ofl/poppins/OFL.txt

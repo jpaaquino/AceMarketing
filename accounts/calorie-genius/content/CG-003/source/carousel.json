@@ -1,0 +1,38 @@
+{
+  "id": "CG-003",
+  "version": "0.1",
+  "status": "draft_for_review",
+  "title": "What does 20% DV actually mean?",
+  "slides": [
+    {
+      "headline": "What does\n20% DV\nactually mean?",
+      "body": "A small label detail, explained.",
+      "diagram": "cover"
+    },
+    {
+      "headline": "It’s a reference\npercentage.",
+      "body": "%DV compares the amount of a nutrient\nin one serving with its daily reference value.",
+      "diagram": "reference"
+    },
+    {
+      "headline": "A useful\nreading guide.",
+      "body": "For an individual nutrient per serving:",
+      "diagram": "guide"
+    },
+    {
+      "headline": "Read the nutrient,\nnot just the number.",
+      "body": "20% DV for fiber and 20% DV for sodium\nrefer to different nutrients and references.",
+      "diagram": "compare"
+    },
+    {
+      "headline": "Check the serving.\nThen the %DV.",
+      "body": "It helps you read the label.\nIt isn’t a personalized nutrition target.\nSave this little guide.",
+      "diagram": "end"
+    }
+  ],
+  "caption": "Ever wondered what that percentage means? Start with the serving size, then check which nutrient it belongs to.\n\nSave this for the next label you read.\n\nUS Nutrition Facts labels. Source: FDA, Percent Daily Value.\n#FoodLabels #NutritionBasics",
+  "source_url": "https://www.fda.gov/food/nutrition-facts-label/lows-and-highs-percent-daily-value-nutrition-facts-label",
+  "source_checked": "2026-12-06",
+  "scheduled_at": null,
+  "post_url": null
+}

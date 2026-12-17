@@ -1,0 +1,38 @@
+{
+  "id": "CG-002",
+  "version": "0.1",
+  "status": "draft_for_review",
+  "title": "Total sugars + added sugars?",
+  "slides": [
+    {
+      "headline": "Total sugars\n+ added sugars?",
+      "body": "You don’t need to add those\ntwo lines together.",
+      "diagram": "cover"
+    },
+    {
+      "headline": "The key word\nis “includes.”",
+      "body": "Simplified US label • fictional example",
+      "diagram": "label"
+    },
+    {
+      "headline": "6g is part\nof the 12g.",
+      "body": "Here, 6g of the total comes from added sugars.\nThe other 6g is naturally occurring.",
+      "diagram": "parts"
+    },
+    {
+      "headline": "The total\nis still 12g.",
+      "body": "Not 18g. The added amount is already\ncounted in total sugars.",
+      "diagram": "total"
+    },
+    {
+      "headline": "One small\nlabel-reading habit.",
+      "body": "Read total sugars first.\nThen look at the included added sugars.\nSave this for your next label check.",
+      "diagram": "end"
+    }
+  ],
+  "caption": "That “includes” line can be easy to misread. Added sugars are already part of total sugars.\n\nSave this for your next label check.\n\nUS labels • fictional example. Source: FDA, Added Sugars on the Nutrition Facts Label.\n#FoodLabels #NutritionBasics",
+  "source_url": "https://www.fda.gov/food/nutrition-facts-label/added-sugars-nutrition-facts-label",
+  "source_checked": "2026-12-06",
+  "scheduled_at": null,
+  "post_url": null
+}

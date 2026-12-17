@@ -1,0 +1,52 @@
+[
+  {
+    "item": "VE-015",
+    "id": 466271330,
+    "uuid": "1737462067193660860",
+    "planner": "https://app.metricool.com/planner/calendar?blogId=8834689&openWithPostUuid=1737462067193660860",
+    "publicationDate": {
+      "dateTime": "2026-12-13T15:08:00",
+      "timezone": "Europe/Madrid"
+    },
+    "network": {
+      "network": "tiktok",
+      "id": "7718790241376750855",
+      "status": "PUBLISHED",
+      "publicUrl": "https://www.tiktok.com/@vamosespanha/video/7718790241376750855",
+      "detailedStatus": "Published"
+    },
+    "title": "Quanto custa uma pasta?",
+    "caption": "No restaurante, a pasta pode estar no prato e no susto que você leva quando chega a conta. 😅 #EspanholDaEspanha #EspanholParaBrasileiros",
+    "alt": [
+      "Ilustração de conta de restaurante. “¡Eso cuesta una pasta!” Na Espanha, o que isso quer dizer? A. Isso custa uma fortuna! B. Isso vem com macarrão!",
+      "Letra A. Isso custa uma fortuna! Na Espanha, pasta também é um jeito informal de falar de dinheiro. Aqui, a pessoa achou o preço bem salgado.",
+      "El alquiler cuesta una pasta. O aluguel custa uma fortuna. Já no cardápio, pasta pode ser macarrão mesmo. O que custa uma fortuna na sua cidade?"
+    ],
+    "url": "https://www.tiktok.com/@vamosespanha/photo/7718790241376750855",
+    "status": "Published and verified on TikTok"
+  },
+  {
+    "item": "VE-016",
+    "id": 466271501,
+    "uuid": "3997554378356114545",
+    "planner": "https://app.metricool.com/planner/calendar?blogId=8834689&openWithPostUuid=3997554378356114545",
+    "publicationDate": {
+      "dateTime": "2026-12-13T23:00:00",
+      "timezone": "Europe/Madrid"
+    },
+    "network": {
+      "network": "tiktok",
+      "status": "PENDING",
+      "detailedStatus": "Pending"
+    },
+    "title": "Pra viagem ou pra tomar aqui?",
+    "caption": "Você já ensaiou o pedido, aí vem aquela pergunta rápida no balcão. ☕ Salva pra lembrar na próxima viagem. #EspanholParaViagem #VamosEspanha",
+    "alt": [
+      "Ilustração de xícara de café. “¿Para tomar aquí o para llevar?” Você quer levar o café. O que responde? A. Para tomar aquí. B. Para llevar.",
+      "Letra B. Para llevar. Para llevar é pra viagem. Se quiser tomar o café ali mesmo, responda “Para tomar aquí”.",
+      "Un café para llevar, por favor. Um café pra viagem, por favor. Quer um chá? Troque un café por un té. Como você pediria um chá pra viagem?"
+    ],
+    "url": null,
+    "status": "Scheduled"
+  }
+]

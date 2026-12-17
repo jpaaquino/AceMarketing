@@ -1,0 +1,122 @@
+[
+  {
+    "id": "CG-004",
+    "slide": 1,
+    "byte_identical": true,
+    "max_mean_channel_error": 0.0
+  },
+  {
+    "id": "CG-004",
+    "slide": 2,
+    "byte_identical": true,
+    "max_mean_channel_error": 0.0
+  },
+  {
+    "id": "CG-004",
+    "slide": 3,
+    "byte_identical": true,
+    "max_mean_channel_error": 0.0
+  },
+  {
+    "id": "CG-004",
+    "slide": 4,
+    "byte_identical": true,
+    "max_mean_channel_error": 0.0
+  },
+  {
+    "id": "CG-004",
+    "slide": 5,
+    "byte_identical": true,
+    "max_mean_channel_error": 0.0
+  },
+  {
+    "id": "CG-007",
+    "slide": 1,
+    "byte_identical": true,
+    "max_mean_channel_error": 0.0
+  },
+  {
+    "id": "CG-007",
+    "slide": 2,
+    "byte_identical": true,
+    "max_mean_channel_error": 0.0
+  },
+  {
+    "id": "CG-007",
+    "slide": 3,
+    "byte_identical": true,
+    "max_mean_channel_error": 0.0
+  },
+  {
+    "id": "CG-006",
+    "slide": 1,
+    "byte_identical": true,
+    "max_mean_channel_error": 0.0
+  },
+  {
+    "id": "CG-006",
+    "slide": 2,
+    "byte_identical": true,
+    "max_mean_channel_error": 0.0
+  },
+  {
+    "id": "CG-006",
+    "slide": 3,
+    "byte_identical": true,
+    "max_mean_channel_error": 0.0
+  },
+  {
+    "id": "CG-005",
+    "slide": 1,
+    "byte_identical": true,
+    "max_mean_channel_error": 0.0
+  },
+  {
+    "id": "CG-005",
+    "slide": 2,
+    "byte_identical": true,
+    "max_mean_channel_error": 0.0
+  },
+  {
+    "id": "CG-008",
+    "slide": 1,
+    "byte_identical": true,
+    "max_mean_channel_error": 0.0
+  },
+  {
+    "id": "CG-008",
+    "slide": 2,
+    "byte_identical": true,
+    "max_mean_channel_error": 0.0
+  },
+  {
+    "id": "CG-009",
+    "slide": 1,
+    "byte_identical": true,
+    "max_mean_channel_error": 0.0
+  },
+  {
+    "id": "CG-009",
+    "slide": 2,
+    "byte_identical": true,
+    "max_mean_channel_error": 0.0
+  },
+  {
+    "id": "CG-010",
+    "slide": 1,
+    "byte_identical": true,
+    "max_mean_channel_error": 0.0
+  },
+  {
+    "id": "CG-010",
+    "slide": 2,
+    "byte_identical": true,
+    "max_mean_channel_error": 0.0
+  },
+  {
+    "id": "CG-010",
+    "slide": 3,
+    "byte_identical": true,
+    "max_mean_channel_error": 0.0
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "verified_date": "2026-12-06",
+  "service": "Metricool",
+  "brand_id": "8605074",
+  "brand_label": "acedigitallabs",
+  "brand_timezone": "Europe/Madrid",
+  "network": "tiktok",
+  "handle": "caloriegeniusapp",
+  "other_connected_accounts": [
+    {
+      "network": "instagram",
+      "handle": "acedigitallabs",
+      "workspace_account": "ace-digital-labs"
+    }
+  ],
+  "routing": "Explicit TikTok-only provider for Calorie Genius; no automatic cross-posting.",
+  "calendar_read_verified": true,
+  "tiktok_publication_tested": false,
+  "publication_authorized": false
+}

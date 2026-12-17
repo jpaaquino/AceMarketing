@@ -1,0 +1,114 @@
+diff --git a/image_search_mcp.py b/image_search_mcp.py
+index e1940a7..7c353d7 100644
+--- a/image_search_mcp.py
++++ b/image_search_mcp.py
+@@ -133,6 +133,7 @@ class ImageResult:
+     source: str
+     license: str
+     attribution_url: Optional[str] = None
++    download_location: Optional[str] = None
+     tags: List[str] = field(default_factory=list)
+ 
+ 
+@@ -272,6 +273,13 @@ class UnsplashProvider(StockImageProvider):
+ 
+     BASE_URL = "https://api.unsplash.com"
+ 
++    @staticmethod
++    def credit_url(url: str) -> str:
++        parts = urllib.parse.urlsplit(url)
++        query = dict(urllib.parse.parse_qsl(parts.query))
++        query.update(utm_source="ace_digital_labs_content", utm_medium="referral")
++        return urllib.parse.urlunsplit(parts._replace(query=urllib.parse.urlencode(query)))
++
+     def __init__(self, api_key: str):
+         """Initialize Unsplash provider with API key."""
+         if not api_key:
+@@ -324,7 +332,7 @@ class UnsplashProvider(StockImageProvider):
+ 
+         results = []
+         for photo in data.get("results", []):
+-            attribution_url = f"https://unsplash.com/photos/{photo['id']}"
++            attribution_url = self.credit_url(photo['links']['html'])
+             results.append(ImageResult(
+                 id=f"unsplash_{photo['id']}",
+                 title=(photo.get("description", "Untitled") or "Untitled"),
+@@ -334,10 +342,11 @@ class UnsplashProvider(StockImageProvider):
+                 width=photo["width"],
+                 height=photo["height"],
+                 photographer=photo["user"]["name"],
+-                photographer_url=photo["user"]["links"]["html"],
++                photographer_url=self.credit_url(photo["user"]["links"]["html"]),
+                 source="Unsplash",
+                 license="Free to use under Unsplash License",
+                 attribution_url=attribution_url,
++                download_location=photo['links']['download_location'],
+                 tags=[tag["title"] for tag in photo.get("tags", [])]
+             ))
+         return results
+@@ -371,10 +380,11 @@ class UnsplashProvider(StockImageProvider):
+             width=photo["width"],
+             height=photo["height"],
+             photographer=photo["user"]["name"],
+-            photographer_url=photo["user"]["links"]["html"],
++            photographer_url=self.credit_url(photo["user"]["links"]["html"]),
+             source="Unsplash",
+             license="Free to use under Unsplash License",
+-            attribution_url=f"https://unsplash.com/photos/{photo['id']}",
++            attribution_url=self.credit_url(photo['links']['html']),
++            download_location=photo['links']['download_location'],
+             tags=[tag["title"] for tag in photo.get("tags", [])]
+         )
+ 
+@@ -702,11 +712,15 @@ class StockImageManager:
+             image_id: Image ID in format provider_id (e.g., pexels_123456)
+             size: Image size variant to download
+                  Options: thumbnail, small, medium, large, original
+-            output_path: Optional path to save the image locally
++            output_path: Optional absolute path in the active project's asset directory
+ 
+         Returns:
+             Dictionary with download information or error
+         """
++        # Cross-project use must never write into an implicit working directory.
++        if output_path is not None and not Path(output_path).is_absolute():
++            return {"error": "output_path must be an absolute path in the active project's asset directory"}
++
+         # Validate size parameter
+         valid_sizes = ["thumbnail", "small", "medium", "large", "original"]
+         if size not in valid_sizes:
+@@ -767,6 +781,18 @@ class StockImageManager:
+         if not image_url:
+             return {"error": "Could not determine image URL for download"}
+ 
++        if image_id.startswith("unsplash_"):
++            tracking_url = image_details.get("download_location")
++            parsed = urllib.parse.urlsplit(tracking_url or "")
++            if parsed.scheme != "https" or parsed.netloc != "api.unsplash.com":
++                return {"error": "Missing or invalid Unsplash download tracking URL"}
++            tracked = await asyncio.to_thread(
++                _request_json, tracking_url, "Unsplash", "download tracking",
++                {"Authorization": f"Client-ID {self.providers['unsplash'].api_key}"},
++            )
++            if not tracked or not tracked.get("url"):
++                return {"error": "Unsplash download tracking failed; download cancelled"}
++
+         try:
+             logger.info(f"Image Search MCP server CWD at download: {os.getcwd()}")
+             # Use pycurl to download the image
+@@ -957,12 +983,9 @@ class ImageSearchServer:
+                 image_id: Image ID in format provider_id (e.g., pexels_123456)
+                 size: Image size variant to download
+                      Options: thumbnail, small, medium, large, original
+-                output_path: Optional path to save the image locally.
+-                    NOTE: If a relative path is provided, it will be resolved
+-                    from the Image Search MCP server's current working directory,
+-                    which may not be the project directory. To ensure the file
+-                    is saved in a specific location, use an absolute path
+-                    (e.g., /home/user/image-search-mcp/downloads/image.jpg).
++                output_path: Optional absolute path in the active project's asset directory.
++                    Relative paths are rejected before API calls. Choose an
++                    absolute destination under the active project's assets.
+ 
+             Returns:
+                 Path to downloaded file or base64 data

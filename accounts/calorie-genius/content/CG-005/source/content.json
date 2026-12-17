@@ -1,0 +1,33 @@
+{
+  "id": "CG-005",
+  "version": "0.2",
+  "title": "Plain yogurt, 6g or 16g of protein?",
+  "slides": 2,
+  "caption": "Two plain yogurts, 10g apart in protein. Which one goes in your breakfast bowl? #AIGenerated",
+  "copy": [
+    [
+      "Plain yogurt.\n6g or 16g of protein?",
+      "Same 170g serving of two Stonyfield whole-milk yogurts."
+    ],
+    [
+      "What the two\nlabels say",
+      "Stonyfield whole-milk plain yogurt · per 170g",
+      "Regular plain",
+      "6g",
+      "PROTEIN",
+      "120 calories",
+      "8g carbs · 7g fat",
+      "Greek plain",
+      "16g",
+      "PROTEIN",
+      "150 calories",
+      "7g carbs · 6g fat",
+      "10g more protein in the Greek serving.",
+      "Different tub sizes? Match the grams per serving first, then compare protein."
+    ]
+  ],
+  "visuals": [
+    "Two bowls of plain yogurt on a kitchen counter.",
+    ""
+  ]
+}

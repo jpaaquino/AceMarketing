@@ -1,0 +1,71 @@
+{
+  "status": "scheduled",
+  "authorized_by": "user",
+  "authorization_date": "2026-12-05",
+  "brand_id": "8605074",
+  "instagram": "acedigitallabs",
+  "scheduled_time_requested": "2026-12-07T11:00:00-03:00",
+  "requested_timezone": "America/Sao_Paulo",
+  "metricool_brand_time": "2026-12-07T15:00:00+01:00",
+  "caption_version": "v0.8",
+  "artwork_version": "v0.6",
+  "delivery_version": "v0.9",
+  "caption": "Você sabe o cuidado que coloca no seu trabalho. Quem chega ao seu perfil ainda está conhecendo essa história. 🤍\n\nUsamos uma confeitaria fictícia para mostrar alguns ajustes que ajudam nessa apresentação.\n\nSalve este checklist e use para revisar a bio do seu negócio.",
+  "media": [
+    {
+      "filename": "slide-01.png",
+      "sha256": "52da25c54097930fb6f5025188d3d30e3faf6437f79fe24d7439b01e0767f303",
+      "bytes": 345395,
+      "order": 1,
+      "metricool_url": "https://static.metricool.com/common/202612/8605074-mtr_3778529542556110445.png"
+    },
+    {
+      "filename": "slide-02.png",
+      "sha256": "28149583b557f9da75b8aefd8c54411ce39e630943868ae5f214201de8e3ddf0",
+      "bytes": 94091,
+      "order": 2,
+      "metricool_url": "https://static.metricool.com/common/202612/8605074-mtr_1986116160266107536.png"
+    },
+    {
+      "filename": "slide-03.png",
+      "sha256": "70fceb83930c36939a8eeba0ab48f64b45e0e92d87dbff88fd122c5015d17acb",
+      "bytes": 111841,
+      "order": 3,
+      "metricool_url": "https://static.metricool.com/common/202612/8605074-mtr_12860118216557744895.png"
+    },
+    {
+      "filename": "slide-04.png",
+      "sha256": "ca7687b25344910405ebb52534ad65a65f33703d96974e13fa575089007f4000",
+      "bytes": 93241,
+      "order": 4,
+      "metricool_url": "https://static.metricool.com/common/202612/8605074-mtr_11567721618797620084.png"
+    },
+    {
+      "filename": "slide-05.png",
+      "sha256": "506e77fe71b51061f88e2b29d80ae268aa6a267fa636789f3f5c92c8b5815398",
+      "bytes": 100704,
+      "order": 5,
+      "metricool_url": "https://static.metricool.com/common/202612/8605074-mtr_14073670986654392786.png"
+    },
+    {
+      "filename": "slide-06.png",
+      "sha256": "10576e16f4c57a97e05f5484f0eafb34e6bc83eb0186c22d9b22e554a35a7acf",
+      "bytes": 315799,
+      "order": 6,
+      "metricool_url": "https://static.metricool.com/common/202612/8605074-mtr_14541452585003424597.png"
+    },
+    {
+      "filename": "slide-07.png",
+      "sha256": "8924188ac4673053467f7dd9f04bd5c982b554a3fd4494f540bd24532b66b8a9",
+      "bytes": 112033,
+      "order": 7,
+      "metricool_url": "https://static.metricool.com/common/202612/8605074-mtr_13880176705485500235.png"
+    }
+  ],
+  "post_id": 455677189,
+  "planner_url": "https://app.metricool.com/planner?blogId=8605074&userId=6807881",
+  "auto_publish": true,
+  "remote_status": "PENDING",
+  "verified_date": "2026-12-05",
+  "verification": "Exact caption, seven ordered remote image SHA-256 hashes, schedule, Instagram-only provider, autoPublish=true and draft=false verified against Metricool readback."
+}

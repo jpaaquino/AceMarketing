@@ -1,0 +1,58 @@
+[
+  {
+    "id": "CG-004",
+    "day": 1,
+    "title": "Too tired to cook? Three backup dinners",
+    "version": "0.4",
+    "caption": "For the evenings when cooking feels like one task too many. Three backup dinners with a clear protein source in each. Which one would you keep on standby?\n\nEstimated nutrition is for the listed portions; brands and amounts vary. Based on USDA data and a reference tuna label. Meal images are AI-generated serving suggestions; cover photo: Shashi Chaturvedula / Unsplash.\n",
+    "slides": 5
+  },
+  {
+    "id": "CG-007",
+    "day": 2,
+    "title": "Weighed your rice after cooking?",
+    "version": "0.2",
+    "caption": "Weighed your rice after cooking? Choose cooked rice in your food log. #AIGenerated\n",
+    "slides": 3
+  },
+  {
+    "id": "CG-006",
+    "day": 3,
+    "title": "No microwave at work?",
+    "version": "0.2",
+    "caption": "No microwave at work? Pack a chicken and hummus wrap, with an apple for later. #AIGenerated\n",
+    "slides": 3
+  },
+  {
+    "id": "CG-005",
+    "day": 4,
+    "title": "Plain yogurt, 6g or 16g of protein?",
+    "version": "0.2",
+    "caption": "Two plain yogurts, 10g apart in protein. Which one goes in your breakfast bowl? #AIGenerated\n",
+    "slides": 2
+  },
+  {
+    "id": "CG-008",
+    "day": 5,
+    "title": "Peanut butter banana overnight oats",
+    "version": "0.2",
+    "caption": "Stir the oats tonight. Tomorrow, just add banana and peanut butter. #AIGenerated\n",
+    "slides": 2
+  },
+  {
+    "id": "CG-009",
+    "day": 6,
+    "title": "Tuna in oil or water?",
+    "version": "0.2",
+    "caption": "Tuna in oil or water? Both cans have 20g of protein. Here’s where they differ. #AIGenerated\n",
+    "slides": 2
+  },
+  {
+    "id": "CG-010",
+    "day": 7,
+    "title": "One pan, three plates. How much oil do you log?",
+    "version": "0.2",
+    "caption": "One pan, three plates. Here’s how to log your share of the olive oil. #AIGenerated\n",
+    "slides": 3
+  }
+]

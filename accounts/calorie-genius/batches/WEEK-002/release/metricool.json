@@ -1,0 +1,163 @@
+[
+  {
+    "id": "CG-011",
+    "metricool_id": 465568349,
+    "planner": "https://app.metricool.com/planner/calendar?blogId=8605074&openWithPostUuid=3172306695803785097",
+    "publication": {
+      "dateTime": "2026-12-13T18:00:00",
+      "timezone": "Europe/Madrid"
+    },
+    "handle": "@caloriegeniusapp",
+    "status": "PENDING",
+    "auto_publish": true,
+    "caption": "Already drained the pot? You can still log dinner.",
+    "media": [
+      "https://static.metricool.com/common/202612/8605074-mtr_4550100652931212775.jpg",
+      "https://static.metricool.com/common/202612/8605074-mtr_17996907029826346670.jpg"
+    ],
+    "tiktok_settings": {
+      "privacyOption": "PUBLIC_TO_EVERYONE",
+      "commercialContentOwnBrand": true,
+      "title": "You weighed the pasta after cooking. Now what?",
+      "photoCoverIndex": 0
+    }
+  },
+  {
+    "id": "CG-012",
+    "metricool_id": 465568475,
+    "planner": "https://app.metricool.com/planner/calendar?blogId=8605074&openWithPostUuid=6123101494939174186",
+    "publication": {
+      "dateTime": "2026-12-14T18:00:00",
+      "timezone": "Europe/Madrid"
+    },
+    "handle": "@caloriegeniusapp",
+    "status": "PENDING",
+    "auto_publish": true,
+    "caption": "Got a can of chickpeas and some bread? Lunch for two.",
+    "media": [
+      "https://static.metricool.com/common/202612/8605074-mtr_15195959569340380777.jpg",
+      "https://static.metricool.com/common/202612/8605074-mtr_5198970538824214152.jpg"
+    ],
+    "tiktok_settings": {
+      "privacyOption": "PUBLIC_TO_EVERYONE",
+      "commercialContentOwnBrand": true,
+      "title": "A can of chickpeas makes two sandwiches.",
+      "photoCoverIndex": 0
+    }
+  },
+  {
+    "id": "CG-013",
+    "metricool_id": 465568481,
+    "planner": "https://app.metricool.com/planner/calendar?blogId=8605074&openWithPostUuid=-5798167949788034642",
+    "publication": {
+      "dateTime": "2026-12-15T18:00:00",
+      "timezone": "Europe/Madrid"
+    },
+    "handle": "@caloriegeniusapp",
+    "status": "PENDING",
+    "auto_publish": true,
+    "caption": "The tare button earns its keep at breakfast.",
+    "media": [
+      "https://static.metricool.com/common/202612/8605074-mtr_5670231471529924409.jpg",
+      "https://static.metricool.com/common/202612/8605074-mtr_13557804723908069085.jpg"
+    ],
+    "tiktok_settings": {
+      "privacyOption": "PUBLIC_TO_EVERYONE",
+      "commercialContentOwnBrand": true,
+      "title": "How much peanut butter made it onto the toast?",
+      "photoCoverIndex": 0
+    }
+  },
+  {
+    "id": "CG-014",
+    "metricool_id": 465568486,
+    "planner": "https://app.metricool.com/planner/calendar?blogId=8605074&openWithPostUuid=-7343793041214124914",
+    "publication": {
+      "dateTime": "2026-12-16T18:00:00",
+      "timezone": "Europe/Madrid"
+    },
+    "handle": "@caloriegeniusapp",
+    "status": "PENDING",
+    "auto_publish": true,
+    "caption": "Warm tortillas make taco night a little less messy.",
+    "media": [
+      "https://static.metricool.com/common/202612/8605074-mtr_3327007487772775780.jpg",
+      "https://static.metricool.com/common/202612/8605074-mtr_12716557205105512996.jpg"
+    ],
+    "tiktok_settings": {
+      "privacyOption": "PUBLIC_TO_EVERYONE",
+      "commercialContentOwnBrand": true,
+      "title": "Corn tortillas cracking at the fold?",
+      "photoCoverIndex": 0
+    }
+  },
+  {
+    "id": "CG-015",
+    "metricool_id": 465568489,
+    "planner": "https://app.metricool.com/planner/calendar?blogId=8605074&openWithPostUuid=-1532004895797851027",
+    "publication": {
+      "dateTime": "2026-12-17T18:00:00",
+      "timezone": "Europe/Madrid"
+    },
+    "handle": "@caloriegeniusapp",
+    "status": "PENDING",
+    "auto_publish": true,
+    "caption": "“Per cup popped” is the part to look for on movie night.",
+    "media": [
+      "https://static.metricool.com/common/202612/8605074-mtr_17247433118808049550.jpg",
+      "https://static.metricool.com/common/202612/8605074-mtr_1340016616512584147.jpg"
+    ],
+    "tiktok_settings": {
+      "privacyOption": "PUBLIC_TO_EVERYONE",
+      "commercialContentOwnBrand": true,
+      "title": "Popcorn says 15 calories. For how much?",
+      "photoCoverIndex": 0
+    }
+  },
+  {
+    "id": "CG-016",
+    "metricool_id": 465568496,
+    "planner": "https://app.metricool.com/planner/calendar?blogId=8605074&openWithPostUuid=-9040221455988667023",
+    "publication": {
+      "dateTime": "2026-12-18T18:00:00",
+      "timezone": "Europe/Madrid"
+    },
+    "handle": "@caloriegeniusapp",
+    "status": "PENDING",
+    "auto_publish": true,
+    "caption": "How many slices did the whole pizza start with?",
+    "media": [
+      "https://static.metricool.com/common/202612/8605074-mtr_17193123258302346665.jpg",
+      "https://static.metricool.com/common/202612/8605074-mtr_13009116466163323164.jpg"
+    ],
+    "tiktok_settings": {
+      "privacyOption": "PUBLIC_TO_EVERYONE",
+      "commercialContentOwnBrand": true,
+      "title": "Two slices. What fraction of the pizza is that?",
+      "photoCoverIndex": 0
+    }
+  },
+  {
+    "id": "CG-017",
+    "metricool_id": 465568499,
+    "planner": "https://app.metricool.com/planner/calendar?blogId=8605074&openWithPostUuid=2645225791227838587",
+    "publication": {
+      "dateTime": "2026-12-19T18:00:00",
+      "timezone": "Europe/Madrid"
+    },
+    "handle": "@caloriegeniusapp",
+    "status": "PENDING",
+    "auto_publish": true,
+    "caption": "Future Friday lunch, taken care of.",
+    "media": [
+      "https://static.metricool.com/common/202612/8605074-mtr_9721887484694884101.jpg",
+      "https://static.metricool.com/common/202612/8605074-mtr_3772416181801726032.jpg"
+    ],
+    "tiktok_settings": {
+      "privacyOption": "PUBLIC_TO_EVERYONE",
+      "commercialContentOwnBrand": true,
+      "title": "Sunday soup for Friday lunch? Freeze that bowl.",
+      "photoCoverIndex": 0
+    }
+  }
+]

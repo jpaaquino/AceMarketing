@@ -1,0 +1,90 @@
+{
+  "version": "Artwork v0.3 / copy v0.4 / caption v0.3",
+  "slides": [
+    {
+      "number": 1,
+      "kind": "cover",
+      "eyebrow": "Checklist",
+      "title": "Seu perfil explica o que você vende — ou faz o cliente adivinhar?",
+      "subtitle": "4 perguntas para revisar o Instagram do seu negócio.",
+      "alt": "Capa com título em texto claro sobre fundo ameixa: Seu perfil explica o que você vende — ou faz o cliente adivinhar? Quatro perguntas para revisar o Instagram do seu negócio. Na parte inferior, fotografia ilustrativa das mãos de uma pessoa trabalhando com massas em uma bancada de padaria. Foto de Maranda Vandergriff no Unsplash. Assinatura @acedigitallabs.",
+      "photo": "bakery-maranda-vandergriff.jpg",
+      "photo_credit": "Maranda Vandergriff / Unsplash"
+    },
+    {
+      "number": 2,
+      "kind": "comparison",
+      "eyebrow": "Clareza no perfil",
+      "title": "O que você vende?",
+      "support": "",
+      "vague": "Transformando sonhos em sabores.",
+      "clear": "Bolos artesanais sob encomenda.",
+      "tag": "Exemplo: uma confeitaria fictícia.",
+      "alt": "Pergunta 1: O que você vende? Em um exemplo de confeitaria fictícia, a frase “Transformando sonhos em sabores.” aparece sob “Fica a dúvida”; a frase “Bolos artesanais sob encomenda.” aparece sob “Mais claro”. Número grande em ameixa, fundo off-white e assinatura @acedigitallabs."
+    },
+    {
+      "number": 3,
+      "kind": "comparison",
+      "eyebrow": "Clareza no perfil",
+      "title": "Para quem ou para qual ocasião?",
+      "support": "",
+      "vague": "Para todos os momentos especiais.",
+      "clear": "Bolos para aniversários e pequenas comemorações.",
+      "tag": "Exemplo fictício.",
+      "alt": "Pergunta 2: Para quem ou para qual ocasião? Em um exemplo de confeitaria fictícia, a frase “Para todos os momentos especiais.” aparece sob “Fica a dúvida”; a frase “Bolos para aniversários e pequenas comemorações.” aparece sob “Mais claro”. Número grande em ameixa, fundo off-white e assinatura @acedigitallabs."
+    },
+    {
+      "number": 4,
+      "kind": "comparison",
+      "eyebrow": "Clareza no perfil",
+      "title": "Onde você atende?",
+      "support": "",
+      "vague": "Entregamos!",
+      "clear": "Entrega em Curitiba. Consulte os bairros.",
+      "tag": "Exemplo fictício.",
+      "alt": "Pergunta 3: Onde você atende? Em um exemplo de confeitaria fictícia, a frase “Entregamos!” aparece sob “Fica a dúvida”; a frase “Entrega em Curitiba. Consulte os bairros.” aparece sob “Mais claro”. Número grande em ameixa, fundo off-white e assinatura @acedigitallabs."
+    },
+    {
+      "number": 5,
+      "kind": "comparison",
+      "eyebrow": "Clareza no perfil",
+      "title": "Qual é o próximo passo do cliente?",
+      "support": "",
+      "vague": "Faça já o seu pedido!",
+      "clear": "Peça o cardápio pelo WhatsApp no link do perfil.",
+      "tag": "Exemplo fictício.",
+      "alt": "Pergunta 4: Qual é o próximo passo do cliente? Em um exemplo de confeitaria fictícia, a frase “Faça já o seu pedido!” aparece sob “Fica a dúvida”; a frase “Peça o cardápio pelo WhatsApp no link do perfil.” aparece sob “Mais claro”. Número grande em ameixa, fundo off-white e assinatura @acedigitallabs."
+    },
+    {
+      "number": 6,
+      "kind": "bio",
+      "eyebrow": "Da pergunta à prática",
+      "title": "Uma bio com as respostas.",
+      "lines": [
+        "Bolos artesanais sob encomenda",
+        "Aniversários e pequenas comemorações",
+        "Curitiba · consulte os bairros",
+        "Cardápio pelo WhatsApp no link do perfil"
+      ],
+      "tag": "Exemplo fictício. Adapte ao seu negócio.",
+      "alt": "Uma bio com as respostas. Ao lado de uma foto ilustrativa de bolo branco com morangos, quatro linhas numeradas: Bolos artesanais sob encomenda; Aniversários e pequenas comemorações; Curitiba, consulte os bairros; Cardápio pelo WhatsApp no link do perfil. Os números relacionam as linhas às perguntas anteriores e não fazem parte da bio. Exemplo fictício, adapte ao seu negócio. Foto de Suhyeon Choi no Unsplash. Assinatura @acedigitallabs.",
+      "photo": "cake-suhyeon-choi.jpg",
+      "photo_credit": "Suhyeon Choi / Unsplash"
+    },
+    {
+      "number": 7,
+      "kind": "checklist",
+      "eyebrow": "Seu perfil, na prática",
+      "title": "Abra seu perfil e confira:",
+      "items": [
+        "O que eu vendo?",
+        "Para quem ou para qual ocasião?",
+        "Onde eu atendo?",
+        "O próximo passo do cliente está claro e funciona?"
+      ],
+      "cta": "Salve para revisar seu perfil.",
+      "alt": "Checklist em texto claro sobre fundo ameixa: O que eu vendo? Para quem ou para qual ocasião? Onde eu atendo? O próximo passo do cliente está claro e funciona? Cada pergunta tem uma caixa de seleção vazia. Convite: Salve para revisar seu perfil. Assinatura @acedigitallabs."
+    }
+  ],
+  "caption": "Quem chega ao seu Instagram consegue entender o que você oferece sem precisar montar um quebra-cabeça?\n\nOlhe para o perfil como alguém que acabou de conhecer o seu negócio:\n\n• O que você vende?\n• Para quem ou para qual ocasião?\n• Onde você atende?\n• Qual é o próximo passo do cliente?\n\nUse a bio do Instagram para apresentar o essencial e os destaques e posts fixados para explicar os detalhes. Depois, teste o caminho de contato: o link abre o destino certo? A pessoa encontra o que você prometeu?\n\nA Ace Digital Labs trabalha com gestão estratégica do Instagram.\n\nSalve este checklist para a próxima revisão do seu perfil.\n\nCuida do perfil com outra pessoa? Envie este checklist para ela.\n\nFotos ilustrativas: Maranda Vandergriff e Suhyeon Choi / Unsplash. A confeitaria do exemplo é fictícia."
+}

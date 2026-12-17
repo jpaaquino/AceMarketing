@@ -1,0 +1,15 @@
+{
+  "checked": "2026-12-06",
+  "sources": [
+    {
+      "name": "USDA FoodData Central: olive oil",
+      "url": "https://fdc.nal.usda.gov/food-details/171413/nutrients",
+      "verified_facts": "884 kcal per 100g. Reference teaspoon 4.5g = 39.78 kcal, rounded 40. Reference tablespoon 13.5g = 119.34 kcal, rounded 119. Illustrative additions, not claims about the pictured bowl or app accuracy."
+    },
+    {
+      "name": "Calorie Genius US App Store listing and review screenshot",
+      "url": "https://apps.apple.com/us/app/calorie-genius-ai-tracker/id6742751299",
+      "verified_facts": "The listing describes photo estimates, ingredient details and review before saving. The published screenshot shows Fix with Genius. Read-only inspection of FoodScannerScreen.swift confirms that the correction action accepts missing food details."
+    }
+  ]
+}

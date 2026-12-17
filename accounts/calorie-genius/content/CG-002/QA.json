@@ -1,0 +1,615 @@
+{
+  "dimensions": [
+    1080,
+    1920
+  ],
+  "slides": 5,
+  "text_bounds_checked": true,
+  "visual_review": "contact sheet, all slides, 2026-12-06",
+  "native_tiktok_preview": false,
+  "approved": false,
+  "text_boxes": [
+    {
+      "slide": 1,
+      "text": "FOOD, EXPLAINED",
+      "bounds": [
+        160,
+        155.0,
+        385,
+        175.0
+      ]
+    },
+    {
+      "slide": 1,
+      "text": "Total sugars",
+      "bounds": [
+        86,
+        265.0,
+        533,
+        341.0
+      ]
+    },
+    {
+      "slide": 1,
+      "text": "+ added sugars?",
+      "bounds": [
+        86,
+        363.8,
+        697,
+        439.8
+      ]
+    },
+    {
+      "slide": 1,
+      "text": "Total sugars",
+      "bounds": [
+        126,
+        720.0,
+        356,
+        759.0
+      ]
+    },
+    {
+      "slide": 1,
+      "text": "12g",
+      "bounds": [
+        760,
+        720.0,
+        851,
+        764.0
+      ]
+    },
+    {
+      "slide": 1,
+      "text": "Includes 6g added sugars",
+      "bounds": [
+        126,
+        850.0,
+        612,
+        889.0
+      ]
+    },
+    {
+      "slide": 1,
+      "text": "One total. Not two amounts to add.",
+      "bounds": [
+        155,
+        975.0,
+        692,
+        999.0
+      ]
+    },
+    {
+      "slide": 1,
+      "text": "You don\u2019t need to add those",
+      "bounds": [
+        86,
+        1265.0,
+        596,
+        1294.0
+      ]
+    },
+    {
+      "slide": 1,
+      "text": "two lines together.",
+      "bounds": [
+        86,
+        1315.7,
+        417,
+        1354.7
+      ]
+    },
+    {
+      "slide": 1,
+      "text": "US label guide \u2022 FDA source in caption",
+      "bounds": [
+        86,
+        1505.0,
+        530,
+        1530.0
+      ]
+    },
+    {
+      "slide": 1,
+      "text": "calorie genius",
+      "bounds": [
+        86,
+        1604.0,
+        254,
+        1629.0
+      ]
+    },
+    {
+      "slide": 1,
+      "text": "01 / 05",
+      "bounds": [
+        820,
+        1604.0,
+        901,
+        1623.0
+      ]
+    },
+    {
+      "slide": 2,
+      "text": "FOOD, EXPLAINED",
+      "bounds": [
+        160,
+        155.0,
+        385,
+        175.0
+      ]
+    },
+    {
+      "slide": 2,
+      "text": "The key word",
+      "bounds": [
+        86,
+        265.0,
+        587,
+        341.0
+      ]
+    },
+    {
+      "slide": 2,
+      "text": "is \u201cincludes.\u201d",
+      "bounds": [
+        86,
+        363.8,
+        574,
+        422.8
+      ]
+    },
+    {
+      "slide": 2,
+      "text": "Nutrition Facts",
+      "bounds": [
+        126,
+        675.0,
+        541,
+        719.0
+      ]
+    },
+    {
+      "slide": 2,
+      "text": "Total Sugars",
+      "bounds": [
+        126,
+        810.0,
+        367,
+        851.0
+      ]
+    },
+    {
+      "slide": 2,
+      "text": "12g",
+      "bounds": [
+        765,
+        810.0,
+        843,
+        848.0
+      ]
+    },
+    {
+      "slide": 2,
+      "text": "Includes 6g Added Sugars",
+      "bounds": [
+        140,
+        927.0,
+        625,
+        965.0
+      ]
+    },
+    {
+      "slide": 2,
+      "text": "Simplified US label \u2022 fictional example",
+      "bounds": [
+        86,
+        1190.0,
+        631,
+        1222.0
+      ]
+    },
+    {
+      "slide": 2,
+      "text": "That line describes part of the total.",
+      "bounds": [
+        86,
+        1300.0,
+        665,
+        1337.0
+      ]
+    },
+    {
+      "slide": 2,
+      "text": "US label guide \u2022 FDA source in caption",
+      "bounds": [
+        86,
+        1505.0,
+        530,
+        1530.0
+      ]
+    },
+    {
+      "slide": 2,
+      "text": "calorie genius",
+      "bounds": [
+        86,
+        1604.0,
+        254,
+        1629.0
+      ]
+    },
+    {
+      "slide": 2,
+      "text": "02 / 05",
+      "bounds": [
+        820,
+        1604.0,
+        901,
+        1623.0
+      ]
+    },
+    {
+      "slide": 3,
+      "text": "FOOD, EXPLAINED",
+      "bounds": [
+        160,
+        155.0,
+        385,
+        175.0
+      ]
+    },
+    {
+      "slide": 3,
+      "text": "6g is part",
+      "bounds": [
+        86,
+        265.0,
+        433,
+        340.0
+      ]
+    },
+    {
+      "slide": 3,
+      "text": "of the 12g.",
+      "bounds": [
+        86,
+        363.8,
+        491,
+        440.8
+      ]
+    },
+    {
+      "slide": 3,
+      "text": "12g TOTAL SUGARS",
+      "bounds": [
+        86,
+        640.0,
+        421,
+        672.0
+      ]
+    },
+    {
+      "slide": 3,
+      "text": "6g",
+      "bounds": [
+        123,
+        790.0,
+        243,
+        877.0
+      ]
+    },
+    {
+      "slide": 3,
+      "text": "added sugars",
+      "bounds": [
+        123,
+        920.0,
+        333,
+        952.0
+      ]
+    },
+    {
+      "slide": 3,
+      "text": "6g",
+      "bounds": [
+        535,
+        790.0,
+        655,
+        877.0
+      ]
+    },
+    {
+      "slide": 3,
+      "text": "naturally occurring",
+      "bounds": [
+        530,
+        920.0,
+        784,
+        949.0
+      ]
+    },
+    {
+      "slide": 3,
+      "text": "Here, 6g of the total comes from added sugars.",
+      "bounds": [
+        86,
+        1160.0,
+        797,
+        1193.0
+      ]
+    },
+    {
+      "slide": 3,
+      "text": "The other 6g is naturally occurring.",
+      "bounds": [
+        86,
+        1202.9,
+        608,
+        1235.9
+      ]
+    },
+    {
+      "slide": 3,
+      "text": "US label guide \u2022 FDA source in caption",
+      "bounds": [
+        86,
+        1505.0,
+        530,
+        1530.0
+      ]
+    },
+    {
+      "slide": 3,
+      "text": "calorie genius",
+      "bounds": [
+        86,
+        1604.0,
+        254,
+        1629.0
+      ]
+    },
+    {
+      "slide": 3,
+      "text": "03 / 05",
+      "bounds": [
+        820,
+        1604.0,
+        901,
+        1623.0
+      ]
+    },
+    {
+      "slide": 4,
+      "text": "FOOD, EXPLAINED",
+      "bounds": [
+        160,
+        155.0,
+        385,
+        175.0
+      ]
+    },
+    {
+      "slide": 4,
+      "text": "The total",
+      "bounds": [
+        86,
+        265.0,
+        411,
+        324.0
+      ]
+    },
+    {
+      "slide": 4,
+      "text": "is still 12g.",
+      "bounds": [
+        86,
+        363.8,
+        487,
+        439.8
+      ]
+    },
+    {
+      "slide": 4,
+      "text": "12g",
+      "bounds": [
+        132,
+        735.0,
+        443,
+        889.0
+      ]
+    },
+    {
+      "slide": 4,
+      "text": "TOTAL SUGARS",
+      "bounds": [
+        132,
+        945.0,
+        459,
+        975.0
+      ]
+    },
+    {
+      "slide": 4,
+      "text": "Not 18g. The added amount is already",
+      "bounds": [
+        86,
+        1220.0,
+        737,
+        1257.0
+      ]
+    },
+    {
+      "slide": 4,
+      "text": "counted in total sugars.",
+      "bounds": [
+        86,
+        1268.1,
+        483,
+        1305.1
+      ]
+    },
+    {
+      "slide": 4,
+      "text": "US label guide \u2022 FDA source in caption",
+      "bounds": [
+        86,
+        1505.0,
+        530,
+        1530.0
+      ]
+    },
+    {
+      "slide": 4,
+      "text": "calorie genius",
+      "bounds": [
+        86,
+        1604.0,
+        254,
+        1629.0
+      ]
+    },
+    {
+      "slide": 4,
+      "text": "04 / 05",
+      "bounds": [
+        820,
+        1604.0,
+        901,
+        1623.0
+      ]
+    },
+    {
+      "slide": 5,
+      "text": "FOOD, EXPLAINED",
+      "bounds": [
+        160,
+        155.0,
+        385,
+        175.0
+      ]
+    },
+    {
+      "slide": 5,
+      "text": "One small",
+      "bounds": [
+        86,
+        265.0,
+        457,
+        324.0
+      ]
+    },
+    {
+      "slide": 5,
+      "text": "label-reading habit.",
+      "bounds": [
+        86,
+        363.8,
+        816,
+        439.8
+      ]
+    },
+    {
+      "slide": 5,
+      "text": "01   READ THE SERVING",
+      "bounds": [
+        128,
+        755.0,
+        530,
+        779.0
+      ]
+    },
+    {
+      "slide": 5,
+      "text": "02   CHECK THE LABEL",
+      "bounds": [
+        128,
+        890.0,
+        508,
+        914.0
+      ]
+    },
+    {
+      "slide": 5,
+      "text": "Read total sugars first.",
+      "bounds": [
+        86,
+        1190.0,
+        429,
+        1224.0
+      ]
+    },
+    {
+      "slide": 5,
+      "text": "Then look at the included added sugars.",
+      "bounds": [
+        86,
+        1234.2,
+        716,
+        1268.2
+      ]
+    },
+    {
+      "slide": 5,
+      "text": "Save this for your next label check.",
+      "bounds": [
+        86,
+        1278.4,
+        623,
+        1312.4
+      ]
+    },
+    {
+      "slide": 5,
+      "text": "US label guide \u2022 FDA source in caption",
+      "bounds": [
+        86,
+        1505.0,
+        530,
+        1530.0
+      ]
+    },
+    {
+      "slide": 5,
+      "text": "calorie genius",
+      "bounds": [
+        86,
+        1604.0,
+        254,
+        1629.0
+      ]
+    },
+    {
+      "slide": 5,
+      "text": "05 / 05",
+      "bounds": [
+        820,
+        1604.0,
+        901,
+        1623.0
+      ]
+    }
+  ],
+  "media": [
+    {
+      "file": "slide-01.png",
+      "sha256": "2547fba4b3e3cf94a130db03c9ab4aeb66cfd23570dd52e16151799fcb4ba41a"
+    },
+    {
+      "file": "slide-02.png",
+      "sha256": "4f7fc91e7fa1bb6a0f70d4b5d582254c4ba9dd367fed836218f9bd994e1874d8"
+    },
+    {
+      "file": "slide-03.png",
+      "sha256": "e72f616edee87f58d4cb618d057d92ef317262d00aac98875bca3de0e5d9c819"
+    },
+    {
+      "file": "slide-04.png",
+      "sha256": "0947619a27fc5ca336f4ef8f859578faad9c27977b03d7c8a5aab23a53ac5324"
+    },
+    {
+      "file": "slide-05.png",
+      "sha256": "fa3765160e168d607773a6263ef87495bf18e4d97b8a25f716c16c0d2479860e"
+    }
+  ]
+}

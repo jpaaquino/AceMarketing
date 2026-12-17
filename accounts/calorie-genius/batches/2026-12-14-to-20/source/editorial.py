@@ -1,0 +1,31 @@
+"""Approved-calendar topics. Rows contain the exact English copy embedded in each edit."""
+# Photo keys identify the four quadrants of each registered illustration sheet.
+# Each slideshow uses a hook, a paced instruction card and a final reference card.
+SLIDES = {
+19: dict(topic='PACKED LUNCH', image='F2', title='Salad soggy by lunch?', deck='The order in the jar makes a difference.', how='Pack it from the bottom up.', how_image='jar', steps=[('Bottom','Vinaigrette'),('Middle','Drained beans + firm veggies'),('Top','Clean, dry lettuce')], end_image='A1', end='Tip it into a bowl at lunch.', detail='Keep the jar upright and cold until you eat. The dressing lands on the greens as you pour.'),
+20: dict(topic='FREEZER DINNER', image='A2', title='A few dumplings left in the bag?', deck='Turn them into a bowl of soup for one.', how='Start in the freezer.', how_image='A3', steps=[('100 g','Chicken mini wontons'),('85 g','Shelled edamame'),('1½ cups','Chicken broth'),('Finish','Sliced scallion')], end_image='A2', end='One bowl of dumpling soup', detail='Cook the wontons and edamame as their bags direct. Add to hot broth and finish with scallion.', macros=('290','19','35','8')),
+23: dict(topic='LEFTOVER CHICKEN', image='B0', title='One potato. A handful of chicken.', deck='Dinner for one, with Buffalo sauce.', how='Split a hot baked potato.', how_image='B1', steps=[('200 g','Baked potato, skin on'),('85 g','Cooked skinless chicken breast'),('1 tbsp','Buffalo sauce'),('30 g','Plain nonfat Greek yogurt')], end_image='B0', end='Buffalo chicken baked potato', detail='Toss the hot shredded chicken in the sauce. Pile it into the potato and spoon the yogurt on top.',macros=('340','34','43','3')),
+24: dict(topic='ICED LATTE', image='B2', title='16 oz latte. How much milk?', deck='Ice and espresso take up space, too.', how='The milk in this glass', how_image='B3', steps=[('Label','120 kcal per cup of 2% milk'),('Poured','3/4 cup of milk = 90 kcal'),('Cup size','2 cups of milk = 240 kcal')], end_image='B2', end='That’s 150 extra calories in the log.', detail='In Calorie Genius, enter “3/4 cup fairlife 2% milk.” Add the espresso and any syrup separately.', note='Milk only · fairlife 2% example'),
+27: dict(topic='BOXED MAC & CHEESE', image='C0', title='Did you count the butter twice?', deck='Check which column you used.', how='One Kraft Original label', how_image='K2', steps=[('250 kcal','1/3 box, dry mix only'),('350 kcal','1 cup prepared as directed'),('Gap','100 kcal per serving')], end_image='C0', end='The 350 already includes the extras.', detail='Followed the box? Log the prepared serving once. Changed the recipe? Start with dry mix and add your share of the milk and butter.'),
+28: dict(topic='TUNA IN WATER', image='K0', title='5 oz of tuna or 113 g?', deck='The water explains the difference.', how='Weigh the difference.', how_image='K1', steps=[('5 oz','About 142 g with water'),('113 g','One drained can on this label'),('29 g','About the weight drained off')], end_image='C2', end='Used the whole can?', detail='Log one 113 g drained serving for the tuna. Half a can? Log half a serving.', note='StarKist Chunk Light in Water · 5 oz'),
+32: dict(topic='OVERNIGHT OATS', image='C3', title='Oats too thick to stir?', deck='Try a tablespoon of milk and stir again.', how='A base for the next jar', how_image='K3', steps=[('1/2 cup','Old-fashioned rolled oats'),('1/2 cup','Milk'),('1/4 cup','Plain yogurt')], end_image='D0', end='Remember 2–2–1.', detail='Two parts oats, two parts milk, one part yogurt. Refrigerate overnight. Save your usual mix in Calorie Genius for next time.'),
+}
+MOTION = {
+21: dict(topic='IN THE APP', title='How much rice is hiding under there?', deck='A photo can miss the portion size.', beat='The estimate is 150 g.', action='Check the brown rice against what you served.', end='Weighed your rice?', take='Tap Fix under Brown rice. Enter your cooked weight before saving.', dur=13),
+22:dict(topic='TAKEOUT MATH',image='G0',title='How much dressing did you use?',deck='Try this when you pour only part of the cup.',beat='Weigh the same cup twice.',action='Before the pour, then after. Both weights include the cup.',end='23 g of dressing poured.',take='Finished the salad? Log 23 g of that dressing in Calorie Genius. Left some? Adjust for what you ate.',value='60 − 37 = 23 g',unit='example cup weights',dur=14),
+25:dict(topic='COOKIE SEASON',image='D3',title='Same cup. Drier cookies?',deck='Watch what happens when you scoop the flour.',beat='Spoon it in. Level the top.',action='Dipping the cup into packed flour can give you more than the recipe intended.',end='Use the grams in your recipe.',take='King Arthur’s all-purpose flour reference is 120 g per cup. If you measure by volume, fluff, spoon and level.',value='120 g',unit='1 cup · King Arthur all-purpose flour',dur=14),
+26:dict(topic='FREEZER TRICK',image='E2',title='One spoonful. Almost a full can left.',deck='Save the rest of the tomato paste for the next pot.',beat='Freeze it by the tablespoon.',action='Spoon separate portions onto a lined tray. Freeze until firm.',end='Straight from freezer to pot.',take='Transfer the firm portions to a labeled freezer bag. Grab one for the next soup or chili.',value='1 piece = 1 tbsp',unit='when frozen by the level tablespoon',dur=14),
+29: dict(topic='IN THE APP', title='Split a bowl with a friend?', deck='The photo estimate covers the whole bowl.', beat='One bowl is 530 kcal.', action='Open Edit details and find Qty.', end='Your half is 265 kcal.', take='Change Qty from 1.0 to 0.5 when you split everything evenly.', dur=12),
+30:dict(topic='LUNCH TO GO',image='J3',title='No fridge at work?',deck='Here’s how to pack a perishable lunch.',beat='Use two cold sources.',action='Pack the chilled wrap in an insulated bag, with cold sources above and below.',end='Freeze a water bottle tonight.',take='It can be the second cold source alongside a frozen gel pack. Refrigerate the lunch on arrival when a fridge is available.',value='1 gel pack + 1 frozen bottle',unit='keep the perishable lunch cold',dur=14)
+}
+
+# Cover cut, final card cut and total runtime, in seconds.
+TIMINGS = {
+    19: (2.25, 6.25, 11),
+    20: (2.5, 7, 13),
+    23: (2.5, 7, 13),
+    24: (2.5, 7, 12),
+    27: (2.5, 7, 13),
+    28: (2.25, 6.75, 12),
+    32: (2.25, 6, 12),
+}

@@ -1,0 +1,200 @@
+[
+  {
+    "id": "CG-004",
+    "version": "0.4",
+    "day": 1,
+    "title": "Too tired to cook? Three backup dinners",
+    "metricool_post_id": 456399098,
+    "provider": {
+      "network": "tiktok",
+      "id": "7716185916347403540",
+      "status": "PUBLISHED",
+      "publicUrl": "https://www.tiktok.com/@caloriegeniusapp/video/7716185916347403540",
+      "detailedStatus": "Published"
+    },
+    "local_time": {
+      "dateTime": "2026-12-06T14:41:00",
+      "timezone": "Europe/Madrid"
+    },
+    "auto_publish": true,
+    "caption": "For the evenings when cooking feels like one task too many. Three backup dinners with a clear protein source in each. Which one would you keep on standby?\n\nEstimated nutrition is for the listed portions; brands and amounts vary. Based on USDA data and a reference tuna label. Meal images are AI-generated serving suggestions; cover photo: Shashi Chaturvedula / Unsplash.",
+    "media": [
+      "https://static.metricool.com/common/202612/8605074-mtr_6211796090365342179.jpg",
+      "https://static.metricool.com/common/202612/8605074-mtr_7571524345000614247.jpg",
+      "https://static.metricool.com/common/202612/8605074-mtr_7077117410150895969.jpg",
+      "https://static.metricool.com/common/202612/8605074-mtr_2317466663190119758.jpg",
+      "https://static.metricool.com/common/202612/8605074-mtr_12532378694383123462.jpg"
+    ],
+    "tiktok_settings": {
+      "privacyOption": "PUBLIC_TO_EVERYONE",
+      "title": "Too tired to cook? Three backup dinners",
+      "photoCoverIndex": 0
+    }
+  },
+  {
+    "id": "CG-007",
+    "version": "0.2",
+    "day": 2,
+    "title": "Weighed your rice after cooking?",
+    "metricool_post_id": 456401376,
+    "provider": {
+      "network": "tiktok",
+      "status": "PENDING",
+      "detailedStatus": "Pending"
+    },
+    "local_time": {
+      "dateTime": "2026-12-07T18:00:00",
+      "timezone": "Europe/Madrid"
+    },
+    "auto_publish": true,
+    "caption": "Weighed your rice after cooking? Choose cooked rice in your food log. #AIGenerated",
+    "media": [
+      "https://static.metricool.com/common/202612/8605074-mtr_14171719644808903557.jpg",
+      "https://static.metricool.com/common/202612/8605074-mtr_1487836576028489900.jpg",
+      "https://static.metricool.com/common/202612/8605074-mtr_512650654690297590.jpg"
+    ],
+    "tiktok_settings": {
+      "privacyOption": "PUBLIC_TO_EVERYONE",
+      "title": "Weighed your rice after cooking?",
+      "photoCoverIndex": 0
+    }
+  },
+  {
+    "id": "CG-006",
+    "version": "0.2",
+    "day": 3,
+    "title": "No microwave at work?",
+    "metricool_post_id": 456401556,
+    "provider": {
+      "network": "tiktok",
+      "status": "PENDING",
+      "detailedStatus": "Pending"
+    },
+    "local_time": {
+      "dateTime": "2026-12-08T18:00:00",
+      "timezone": "Europe/Madrid"
+    },
+    "auto_publish": true,
+    "caption": "No microwave at work? Pack a chicken and hummus wrap, with an apple for later. #AIGenerated",
+    "media": [
+      "https://static.metricool.com/common/202612/8605074-mtr_16137150081310937671.jpg",
+      "https://static.metricool.com/common/202612/8605074-mtr_17560796789119733282.jpg",
+      "https://static.metricool.com/common/202612/8605074-mtr_2410045815250109370.jpg"
+    ],
+    "tiktok_settings": {
+      "privacyOption": "PUBLIC_TO_EVERYONE",
+      "title": "No microwave at work?",
+      "photoCoverIndex": 0
+    }
+  },
+  {
+    "id": "CG-005",
+    "version": "0.2",
+    "day": 4,
+    "title": "Plain yogurt, 6g or 16g of protein?",
+    "metricool_post_id": 456401650,
+    "provider": {
+      "network": "tiktok",
+      "status": "PENDING",
+      "detailedStatus": "Pending"
+    },
+    "local_time": {
+      "dateTime": "2026-12-09T18:00:00",
+      "timezone": "Europe/Madrid"
+    },
+    "auto_publish": true,
+    "caption": "Two plain yogurts, 10g apart in protein. Which one goes in your breakfast bowl? #AIGenerated",
+    "media": [
+      "https://static.metricool.com/common/202612/8605074-mtr_6192470341153888437.jpg",
+      "https://static.metricool.com/common/202612/8605074-mtr_14981674957815271071.jpg"
+    ],
+    "tiktok_settings": {
+      "privacyOption": "PUBLIC_TO_EVERYONE",
+      "title": "Plain yogurt, 6g or 16g of protein?",
+      "photoCoverIndex": 0
+    }
+  },
+  {
+    "id": "CG-008",
+    "version": "0.2",
+    "day": 5,
+    "title": "Peanut butter banana overnight oats",
+    "metricool_post_id": 456401681,
+    "provider": {
+      "network": "tiktok",
+      "status": "PENDING",
+      "detailedStatus": "Pending"
+    },
+    "local_time": {
+      "dateTime": "2026-12-10T18:00:00",
+      "timezone": "Europe/Madrid"
+    },
+    "auto_publish": true,
+    "caption": "Stir the oats tonight. Tomorrow, just add banana and peanut butter. #AIGenerated",
+    "media": [
+      "https://static.metricool.com/common/202612/8605074-mtr_18302663688841722352.jpg",
+      "https://static.metricool.com/common/202612/8605074-mtr_13663979998511365269.jpg"
+    ],
+    "tiktok_settings": {
+      "privacyOption": "PUBLIC_TO_EVERYONE",
+      "title": "Peanut butter banana overnight oats",
+      "photoCoverIndex": 0
+    }
+  },
+  {
+    "id": "CG-009",
+    "version": "0.2",
+    "day": 6,
+    "title": "Tuna in oil or water?",
+    "metricool_post_id": 456401718,
+    "provider": {
+      "network": "tiktok",
+      "status": "PENDING",
+      "detailedStatus": "Pending"
+    },
+    "local_time": {
+      "dateTime": "2026-12-11T18:00:00",
+      "timezone": "Europe/Madrid"
+    },
+    "auto_publish": true,
+    "caption": "Tuna in oil or water? Both cans have 20g of protein. Here’s where they differ. #AIGenerated",
+    "media": [
+      "https://static.metricool.com/common/202612/8605074-mtr_4578483724705799250.jpg",
+      "https://static.metricool.com/common/202612/8605074-mtr_17268389293276752863.jpg"
+    ],
+    "tiktok_settings": {
+      "privacyOption": "PUBLIC_TO_EVERYONE",
+      "title": "Tuna in oil or water?",
+      "photoCoverIndex": 0
+    }
+  },
+  {
+    "id": "CG-010",
+    "version": "0.2",
+    "day": 7,
+    "title": "One pan, three plates. How much oil do you log?",
+    "metricool_post_id": 456402106,
+    "provider": {
+      "network": "tiktok",
+      "status": "PENDING",
+      "detailedStatus": "Pending"
+    },
+    "local_time": {
+      "dateTime": "2026-12-12T18:00:00",
+      "timezone": "Europe/Madrid"
+    },
+    "auto_publish": true,
+    "caption": "One pan, three plates. Here’s how to log your share of the olive oil. #AIGenerated",
+    "media": [
+      "https://static.metricool.com/common/202612/8605074-mtr_4706226627138456286.jpg",
+      "https://static.metricool.com/common/202612/8605074-mtr_5333551109581426131.jpg",
+      "https://static.metricool.com/common/202612/8605074-mtr_786599559660914909.jpg"
+    ],
+    "tiktok_settings": {
+      "privacyOption": "PUBLIC_TO_EVERYONE",
+      "commercialContentOwnBrand": true,
+      "title": "One pan, three plates. How much oil do you log?",
+      "photoCoverIndex": 0
+    }
+  }
+]

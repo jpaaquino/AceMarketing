@@ -1,0 +1,7 @@
+# CG-027 · Asset record
+
+C0 shows the prepared bowl. K2 shows the dry mix. [Generated kitchen shots](../../../batches/2026-12-14-to-20/source/kitchen-shot-prompts.json) · [Original images](../../../batches/2026-12-14-to-20/source/image-prompts.json).
+
+The food illustrations were generated with the built-in subscription tool where used. Editable typography and layout are in the [batch source](../../../batches/2026-12-14-to-20/source/). Apply TikTok’s native AI label for the realistic generated food illustration.
+
+Music for this edit is *Winter Wind* by Diego Nava, starting at 45.40 seconds. Mixkit stock music, asset 502, downloaded December 13, 2026. [License and mix notes](../../../batches/2026-12-14-to-20/music.md) · [Source and recording digest](../../../batches/2026-12-14-to-20/source/music-sources.json).
